@@ -344,7 +344,11 @@
   .eg-wrap{padding-top:0}
   .eg.withdiag{width:calc(100% - 36px)}   /* room for the last slanted label, so no sideways scroll bar */
 
-  .refresh-btn{margin-left:auto;font-size:12px;font-weight:700;padding:5px 11px;border-radius:7px;background:var(--red);border-color:var(--red);color:#fff;white-space:nowrap}
+  .live-badge{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#EEF6D3;color:#15131E;border:1px solid #C8E772;white-space:nowrap}
+  .live-badge i{width:8px;height:8px;border-radius:50%;background:#6E9A1E;animation:lvpulse 2s infinite}
+  .live-badge.off{background:#FBE3EE;border-color:#D9578F}.live-badge.off i{background:#D9578F;animation:none}
+  @keyframes lvpulse{0%{box-shadow:0 0 0 0 rgba(110,154,30,.6)}70%{box-shadow:0 0 0 7px rgba(110,154,30,0)}100%{box-shadow:0 0 0 0 rgba(110,154,30,0)}}
+  .refresh-btn{margin-left:6px;font-size:12px;font-weight:700;padding:5px 11px;border-radius:7px;background:var(--red);border-color:var(--red);color:#fff;white-space:nowrap}
   .refresh-btn:hover{background:#4a3a9c;border-color:#4a3a9c;color:#fff}
   .diag-btn{margin-left:6px;font-size:12px;font-weight:700;padding:5px 11px;border-radius:7px;color:var(--red);border-color:var(--red);white-space:nowrap}
   .diag-btn.on{background:var(--red);color:#fff}
@@ -440,7 +444,7 @@
     <!-- CALENDAR -->
     <div class="card">
       <div class="card-h"><h2 id="calTitle">Calendar</h2><span class="sub" id="calSub"></span>
-        <button class="refresh-btn" id="btnRefresh" title="Re-read the Google Sheet (e.g. after someone edited it directly) and update everyone">&#8635; Refresh</button>
+        <span class="live-badge" id="liveBadge" title="Changes from others appear automatically"><i></i><b>Live</b></span><button class="refresh-btn" id="btnRefresh" style="display:none" title="Admin: re-read the Google Sheet (e.g. after someone edited it directly) and update everyone">&#8635; Sync from sheet</button>
         <button id="btnDiag" class="diag-btn" style="display:none" title="Show or hide the day labels above the dates">&#9662; Show day labels</button></div>
       <div id="calWrap"></div>
       <div class="legend" id="legend"></div>
@@ -897,7 +901,7 @@
         $('loading').style.display = 'none';
         render();
         if (!force) refreshMe();
-        if (force) showToast('<b>&#8635; Refreshed from the schedule sheet.</b><br>Everyone now sees the latest data.', false);
+        if (force) showToast('<b>&#8635; Synced from the schedule sheet.</b><br>Everyone now sees the latest data.', false);
       })
       .catch(function(e){
         var m = String(e && e.message || e);
@@ -1730,6 +1734,7 @@
     var k = ym(state.y, state.m), lk = isLockedYm(k);
     $('btnLock').style.display = isAdmin() ? '' : 'none';          // Lock In / Unlock: Admin only
     $('btnAdmins').style.display = isAdmin() ? '' : 'none';        // Assign an Admin: Admin only
+    $('btnRefresh').style.display = isAdmin() ? '' : 'none';       // Sync from sheet: Admin only (the page is live)
     $('btnLock').disabled = !hasSheet(k) || !loaded[k];
     $('btnLock').innerHTML = lk ? '&#128275; Unlock to Edit' : '&#128274; Lock In';
     $('btnLock').className = 'lock-btn' + (lk ? ' unlock' : '');
@@ -2016,6 +2021,10 @@
   $('btnPrev').addEventListener('click', function(){ go(-1); });
   $('btnNext').addEventListener('click', function(){ go(1); });
   $('btnRefresh').addEventListener('click', function(){ loadInitial(true); });   // unsaved changes are kept
+  // Live / Offline badge
+  function liveBadge(){ var el = $('liveBadge'); if (!el) return; var on = navigator.onLine; el.classList.toggle('off', !on); el.querySelector('b').textContent = on ? 'Live' : 'Offline';
+    el.title = on ? 'Changes from others appear automatically' : 'No internet — changes will show when you are back online'; }
+  window.addEventListener('online', liveBadge); window.addEventListener('offline', liveBadge); liveBadge();
   $('btnSave').addEventListener('click', saveAll);
   $('btnLock').addEventListener('click', lockClick);
   $('btnExport').addEventListener('click', exportClick);

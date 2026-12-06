@@ -1,0 +1,2110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFMRC Leave Monitoring</title>
+<meta name="theme-color" content="#5C4AB6">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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"><link rel="preconnect" href="https://firestore.googleapis.com">
+<link rel="preconnect" href="https://script.google.com">
+<script src="config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* THEME: violet / lime / pink / ink (inspired by thescenemnl) */
+    --red:#5C4AB6; --red-dark:#46379A;          /* violet: header, main buttons */
+    --gold:#D9578F; --gold-soft:#FBE6F0;        /* pink: holidays, Save Changes, notes */
+    --sage:#C8E772;                              /* lime: accents, events, today */
+    --black:#15131E; --charcoal:#15131E; --smoke:#15131E; --white:#fff;   /* ink */
+    --line:#E3DFF2; --muted:#6B6880; --bg:#F6F4FC; --weekend:#EFECF8; --hol:#FBE3EE;
+    --font:'Bricolage Grotesque',Inter,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:var(--font);background:var(--bg);color:var(--charcoal);font-size:14px}
+
+  /* ---------- header ---------- */
+  header{background:var(--red);color:#fff;padding:18px 28px 16px;border-bottom:4px solid var(--gold)}
+  .head-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap;max-width:1640px;margin:0 auto}
+  .logo{height:46px;width:auto;display:block}
+  .logo-div{width:1px;height:40px;background:rgba(255,255,255,.35);margin:0 2px}
+  .mark{display:flex;gap:4px;align-items:flex-end;height:34px}
+  .mark span{display:block;width:7px;background:var(--sage);border-radius:1px}
+  .mark span:nth-child(1){height:34px}.mark span:nth-child(2){height:22px}.mark span:nth-child(3){height:34px}
+  .titles h1{margin:0;font-size:22px;font-weight:700;letter-spacing:.3px}
+  .titles p{margin:2px 0 0;font-family:var(--font);font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--sage)}
+  .updated{margin-left:auto;font-size:12px;opacity:.85;text-align:right}
+
+  main{max-width:1640px;margin:0 auto;padding:20px 28px 40px}
+
+  /* ---------- filters ---------- */
+  .filters{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}
+  .f{display:flex;flex-direction:column;gap:5px;min-width:150px}
+  .f label{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--muted)}
+  select{font:inherit;padding:8px 30px 8px 10px;border:1px solid #d6cdb9;border-radius:7px;background:#fff;color:var(--charcoal);cursor:pointer;
+    appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--red) 50%),linear-gradient(135deg,var(--red) 50%,transparent 50%);
+    background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+  select:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .f.emp{min-width:220px}.f.type{min-width:240px}
+  .btns{display:flex;gap:6px;margin-left:auto}
+  button{font:inherit;font-weight:500;border:1px solid #d6cdb9;background:#fff;color:var(--charcoal);padding:8px 12px;border-radius:7px;cursor:pointer}
+  button:hover{border-color:var(--red);color:var(--red)}
+  button.primary{background:var(--red);border-color:var(--red);color:#fff}
+  button.primary:hover{background:var(--red-dark);color:#fff}
+
+  .today-strip{background:var(--gold-soft);border:1px solid var(--gold);border-radius:10px;padding:10px 14px;margin-bottom:16px;font-size:13.5px}
+  .today-strip b{color:var(--red)}
+
+  /* ---------- layout ---------- */
+  .grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px}
+  .card-h{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+  .card-h h2{margin:0;font-size:18px;font-weight:700}
+  .card-h .sub{color:var(--muted);font-size:12.5px}
+
+  /* ---------- calendar ---------- */
+  .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+  .dow{padding:11px 8px;font-size:12.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:#fff;background:var(--smoke);text-align:center}
+  .dow.we{background:#2c5f49}
+  .day{min-height:150px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 8px 10px;cursor:pointer;position:relative;transition:background .15s}
+  .day:nth-child(7n){border-right:none}
+  body:not(.viewonly) .day:not(.nopop):hover{background:#faf7f0}
+  .day.out{background:#fafafa;cursor:default}
+  .day.we{background:var(--weekend)}
+  .day.hol{background:var(--hol)}
+  .day.evd{background:#EEF6D3;box-shadow:inset 0 3px 0 var(--sage)}
+  .day.today{box-shadow:inset 0 0 0 2px var(--red)}
+  .dnum{font-weight:700;font-size:16px;display:flex;align-items:center;gap:6px}
+  .dnum .cnt{margin-left:auto;font-size:12px;background:var(--red);color:#fff;border-radius:10px;padding:1px 7px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:2px 6px;border-radius:4px;margin-top:4px}
+  .tag.hol{background:var(--gold);color:#fff}
+  .tag.ev{background:var(--sage);color:var(--charcoal)}
+  .chips{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+  .chip{display:flex;align-items:center;gap:6px;font-size:13px;line-height:1.3;padding:3px 7px;border-radius:4px;background:#f4f0e6;border-left:3px solid #888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .chip b{font-size:11px;font-weight:700;flex:none}
+  .more{font-size:11px;color:var(--red);font-weight:500;padding-left:4px}
+  .nosheet{padding:50px 20px;text-align:center;color:var(--muted)}
+
+  .legend{display:flex;flex-wrap:wrap;gap:10px 16px;padding:10px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+
+  /* ---------- summary ---------- */
+  .seg{display:flex;margin-left:auto;border:1px solid #d6cdb9;border-radius:7px;overflow:hidden}
+  .seg button{border:none;border-radius:0;padding:6px 10px;font-size:12px}
+  .seg button.on{background:var(--red);color:#fff}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  th{font-size:10.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);background:#f9f5ec}
+  tbody tr{cursor:pointer}
+  tbody tr:hover{background:#faf7f0}
+  tr.sel td{background:var(--gold-soft)}
+  td.zero{color:#c4bdac}
+  td.tot{font-weight:700;color:var(--red)}
+  tfoot td{font-weight:700;background:#f9f5ec}
+  .tbl-wrap{overflow-x:auto}
+
+  .notes{padding:12px 16px}
+  .note{padding:9px 11px;border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:4px;margin-bottom:8px;font-size:13px}
+  .empty{color:var(--muted);font-size:13px;padding:4px 0}
+
+  .list{padding:4px 16px 12px;max-height:340px;overflow:auto}
+  .li{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px}
+  .li .dt{width:84px;flex:none;color:var(--muted);font-size:12px}
+  .badge{font-size:10.5px;font-weight:700;color:#fff;border-radius:4px;padding:2px 6px;margin-left:auto;flex:none}
+
+  /* ---------- modal ---------- */
+  .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+  .modal-bg.show{display:flex}
+  .modal{background:#fff;border-radius:12px;width:100%;max-width:440px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .modal-h{background:var(--red);color:#fff;padding:14px 18px;border-bottom:3px solid var(--gold);display:flex;align-items:center}
+  .modal-h h3{margin:0;font-size:16px}
+  .modal-h button{margin-left:auto;background:transparent;border:none;color:#fff;font-size:20px;padding:0 4px}
+  .modal-b{padding:14px 18px 18px;max-height:60vh;overflow:auto}
+
+  /* ---------- day note editor ---------- */
+  .ned{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+  .ned label{display:block;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .ned input{width:100%;font:inherit;padding:9px 10px;border:1px solid #d6cdb9;border-radius:7px}
+  .ned input:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .quick{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+  .quick button{font-size:12px;padding:4px 9px;border-radius:14px}
+  .ned .row{display:flex;gap:8px}
+  .ned .row button{flex:1}
+  .ned .hint{font-size:11.5px;color:var(--muted);margin-top:8px}
+  .nmsg{font-size:12.5px;margin-top:8px;min-height:16px}
+  .nmsg.err{color:#a3261b}.nmsg.ok{color:var(--red)}
+  button:disabled{opacity:.55;cursor:wait}
+
+  /* ---------- save changes ---------- */
+  .f.savebox{min-width:0}
+  .savebtns{display:flex;gap:6px}
+  .save-btn{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:700}
+  .save-btn:hover{background:#9a5e30;border-color:#9a5e30;color:#fff}
+  .save-btn:disabled{background:#e7dccb;border-color:#e7dccb;color:#9b917f;cursor:default;opacity:1}
+  #saveLbl.has{color:var(--gold)}
+  .lock-btn{background:var(--charcoal);border-color:var(--charcoal);color:#fff;font-weight:700}
+  .lock-btn:hover{background:#000;border-color:#000;color:#fff}
+  .lock-btn.unlock{background:#fff;color:var(--charcoal);border-color:var(--charcoal)}
+  .lock-btn.unlock:hover{background:var(--gold-soft);color:var(--charcoal)}
+  .lock-btn:disabled{opacity:.45;cursor:default}
+  .exp-btn{background:#fff;border-color:var(--red);color:var(--red);font-weight:700}
+  .exp-btn:hover{background:var(--red);color:#fff}
+  .exp-btn:disabled{opacity:.5;cursor:wait}
+  .adm-btn{background:#fff;border-color:var(--gold);color:var(--gold);font-weight:700}
+  .adm-btn:hover{background:var(--gold);color:#fff}
+  .adm-list{max-height:calc(60vh - 200px);min-height:150px;overflow-y:auto;margin:6px 0 4px;text-align:left;border:1px solid var(--line);border-radius:10px}
+  .adm-row{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line)}
+  .adm-row:last-child{border-bottom:none}
+  .adm-row .av{width:32px;height:32px;font-size:12px}
+  .adm-row .nm2{flex:1;min-width:0;font-size:13.5px;line-height:1.25}
+  .adm-row .nm2 small{display:block;color:var(--muted);font-size:11.5px}
+  .adm-tag{background:var(--gold);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.6px;padding:2px 7px;border-radius:6px;margin-left:6px;vertical-align:middle}
+  .adm-row button{padding:5px 12px;font-size:12px;white-space:nowrap}
+  .adm-row button.give{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+  .adm-row button.take{background:#fff;border-color:#c0392b;color:#c0392b}
+  .adm-row button.take:hover{background:#c0392b;color:#fff}
+  .exp-opts{display:flex;flex-direction:column;gap:8px;margin-top:14px;text-align:left}
+  .exp-opt{display:flex;gap:10px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:9px;cursor:pointer;font-size:13.5px}
+  .exp-opt:hover{border-color:var(--red);background:#faf7f0}
+  .exp-opt input{accent-color:var(--red)}
+  .exp-opt small{display:block;color:var(--muted);font-size:12px}
+  .exp-custom{border:1px solid var(--line);border-radius:9px;padding:8px 12px;max-height:210px;overflow:auto;background:#FAF8FF;margin-top:-2px}
+  .exp-year + .exp-year{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+  .exp-yh{display:flex;align-items:center;justify-content:space-between;font-size:13px;margin-bottom:6px}
+  .exp-all{font-size:11px;padding:2px 9px;border-radius:12px}
+  .exp-months{display:grid;grid-template-columns:repeat(6,1fr);gap:4px 6px}
+  .exp-months label{display:flex;align-items:center;gap:4px;font-size:12.5px;cursor:pointer;padding:3px 2px;border-radius:5px}
+  .exp-months label:hover{background:#EFECF8}
+  .exp-months input{accent-color:var(--red);margin:0}
+  .exp-name{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.45;word-break:break-word}
+  .exp-name b{color:var(--charcoal)}
+  .lockbadge{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;
+    background:var(--charcoal);color:#fff;border-radius:4px;padding:3px 8px;vertical-align:3px}
+  .cf{text-align:center;padding:6px 4px 2px}
+  .cf-ic{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:30px;
+    background:var(--gold-soft);border:2px solid var(--gold)}
+  .cf-ic.dark{background:#ecebe6;border-color:var(--charcoal)}
+  .cf h4{margin:0 0 8px;font-size:19px;color:var(--charcoal)}
+  .cf p{margin:0 auto 6px;color:#55544f;font-size:13.5px;line-height:1.5;max-width:340px}
+  .cf ul{text-align:left;margin:12px auto 4px;padding:10px 14px 10px 30px;max-width:340px;background:#faf7f0;border-radius:8px;font-size:13px;color:#55544f}
+  .cf ul li{margin:3px 0}
+  .cf .row{display:flex;gap:10px;margin-top:18px}
+  .cf .row button{flex:1;padding:10px;font-weight:700}
+  .modal.pop{animation:popIn .18s ease-out}
+  @keyframes popIn{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .viewseg{margin-left:0;margin-right:6px}
+  .viewseg button{padding:8px 12px;font-size:13px}
+  /* employee view grid */
+  .eg-wrap{overflow-x:auto;overflow-y:visible}   /* full height - no inner scroll bar (sideways scroll only on small screens) */
+  table.eg{border-collapse:separate;border-spacing:0;font-size:12.5px;width:100%;table-layout:fixed}
+  .eg th,.eg td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;padding:0;height:38px;min-width:29px}
+  .eg thead th{position:sticky;top:0;z-index:2;background:var(--smoke);color:#fff;font-size:11px;font-weight:700;letter-spacing:.3px;height:auto;padding:6px 2px;text-transform:none}
+  .eg thead th small{display:block;font-weight:400;opacity:.8;font-size:10px}
+  .eg thead th.we{background:#2c5f49}
+  .eg thead th.hol{background:var(--gold)}
+  .eg thead th.evh{box-shadow:inset 0 -4px 0 var(--sage)}
+  .eg th.nm,.eg td.nm{position:sticky;left:0;z-index:1;background:#fff;text-align:left;padding:0 8px;width:118px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}
+  .eg thead th.nm{z-index:3;background:var(--smoke)}
+  .eg td.tot,.eg th.tot{width:44px;font-weight:700;color:var(--red);background:#f9f5ec}
+  .eg thead th.tot{background:var(--smoke);color:#fff}
+  .eg td.c{cursor:pointer}
+  .eg td.c.nopop,.day.nopop{cursor:default}
+  body.viewonly .eg td.c,body.viewonly .day,body.viewonly .notes{cursor:default}
+  body:not(.viewonly) .eg td.c:not(.nopop):hover{background:#faf7f0}
+  .eg td.we{background:var(--weekend)}
+  .eg td.hol{background:var(--hol)}
+  .eg td.evd{background:#EEF6D3}
+  .eg td.today{background-image:linear-gradient(rgba(181,112,59,.08),rgba(181,112,59,.08))}
+  .eg thead th.today{background:var(--gold);box-shadow:inset 0 -3px 0 #fff}
+  .eg thead th.today small{opacity:1;font-weight:700}
+  .eg tr.selrow td.nm{background:var(--gold-soft);color:var(--red);font-weight:700}
+  .eg .code{display:inline-block;font-size:9.5px;font-weight:700;padding:3px 2px;border-radius:4px;color:#fff;line-height:1.1}
+  .eg .code.sm{font-size:7.5px;padding:3px 1px;letter-spacing:-.2px;max-width:100%;overflow:hidden}
+  .eg .code.p{outline:1.5px dashed var(--gold);outline-offset:1px}
+  .eg .hl{font-size:9.5px;font-weight:700;color:var(--gold)}
+  .eg .off{font-size:9.5px;color:#a7a294}
+  .eg tfoot td{background:#f9f5ec;font-weight:700;font-size:11.5px;height:30px}
+  .eg tfoot td.nm{background:#f9f5ec}
+  .eg-notes{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  .mn-add{margin-left:auto;font-size:12px;padding:5px 10px;white-space:nowrap;flex:none;font-weight:700;color:var(--red);border-color:var(--red)}
+  #notes.click{cursor:pointer}
+  #notes.click:hover .empty{color:var(--red)}
+  .note{position:relative}
+  .mn-clr{color:#a3261b;border-color:#d9b3ae}
+  /* Notes header: buttons stay inside the card - they move under the title when there is no room */
+  .notes-card .card-h{flex-wrap:wrap;row-gap:8px}
+  .mn-btns{display:flex;gap:6px;margin-left:auto}
+  .mn-btns .mn-add{margin-left:0;padding:4px 9px;font-size:11.5px}
+  .note{padding-right:70px !important}
+  .note .x{position:absolute;top:50%;right:8px;transform:translateY(-50%);font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:5px;
+    background:#fff;border:1px solid #d9b3ae;color:#a3261b}
+  .note .x:hover{background:#fbeceb;color:#a3261b;border-color:#a3261b}
+  .note .x.undo{border-color:var(--gold);color:var(--gold)}
+  .note.rm{text-decoration:line-through;opacity:.6}
+  .note.add{outline:1.5px dashed var(--gold);outline-offset:-1px}
+  .note .tag{margin-left:6px;text-decoration:none}
+  .ned textarea{width:100%;font:inherit;padding:9px 10px;border:1px solid #d6cdb9;border-radius:7px;min-height:74px;resize:vertical}
+  .ned textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .grid3{display:grid;grid-template-columns:90px 1fr;gap:8px 10px;margin-bottom:12px}
+  .grid3 select{width:100%}
+  .add-sheet{margin-top:14px;padding:11px 20px;font-size:14px;font-weight:700}
+  .nosheet small{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+  /* employee pictures (Employee view) */
+  .av{width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12px;
+    border:2px solid #fff;box-shadow:0 0 0 1.5px var(--line);overflow:hidden;vertical-align:middle;flex:none;position:relative}
+  .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .eg th.nm.avc,.eg td.nm.avc{width:66px;text-align:center;padding:0 3px}
+  .eg td.nm.avc small{display:block;font-size:10px;color:var(--muted);margin-top:2px;line-height:1.1;font-weight:500;overflow:hidden;text-overflow:ellipsis}
+  .eg.withname td.nm.avc{height:52px}
+  .eg tr.selrow td.nm.avc .av{box-shadow:0 0 0 2.5px var(--gold)}
+  .lockmsg{margin-top:14px;padding:10px 12px;background:#f1efe9;border-left:3px solid var(--charcoal);border-radius:4px;font-size:13px}
+  .day.pend{outline:2px dashed var(--gold);outline-offset:-4px}
+  .chip.pchip{outline:1.5px dashed var(--gold);outline-offset:-1px}
+  .choices{display:flex;gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+  .choices button{flex:1;padding:12px 10px;font-size:14px;font-weight:700}
+  .ned select{width:100%;margin-bottom:12px}
+  .back{background:none;border:none;color:var(--red);padding:0;font-size:12.5px;font-weight:700;margin-bottom:10px}
+  .back:hover{text-decoration:underline}
+  .who{font-weight:700;color:var(--red)}
+  .tag.pend{background:#fff;color:var(--gold);border:1px dashed var(--gold)}
+  .toast{position:fixed;right:20px;bottom:20px;max-width:420px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);
+    border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:12px 36px 12px 14px;font-size:13px;z-index:70;display:none}
+  .toast.show{display:block}
+  .toast.err{border-left-color:#a3261b}
+  .toast button{position:absolute;top:6px;right:8px;border:none;background:none;font-size:18px;padding:0 4px}
+  .toast ul{margin:6px 0 0;padding-left:18px}
+  .toast li{margin:2px 0}
+
+  /* ---------- loading ---------- */
+  .loading{position:fixed;inset:0;background:rgba(244,239,228,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;z-index:60;color:var(--smoke)}
+  .spin{width:38px;height:38px;border:4px solid var(--gold-soft);border-top-color:var(--red);border-radius:50%;animation:sp 0.8s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+
+  footer{text-align:center;font-size:11.5px;color:var(--muted);padding:10px}
+
+  @media (max-width:1100px){.grid{grid-template-columns:1fr}}
+  @media (max-width:760px){
+    header{padding:14px 16px}main{padding:14px 12px 30px}
+    .f,.f.emp,.f.type{min-width:calc(50% - 7px);flex:1}
+    .btns{margin-left:0;width:100%}.btns button{flex:1}
+    .day{min-height:70px;padding:4px}
+    .chip{font-size:0;padding:0;height:6px;border-left-width:0;border-radius:3px;background:var(--c) !important}
+    .chip b{display:none}
+    .tag{font-size:8px;padding:1px 3px}
+    .dnum .cnt{font-size:10px;padding:0 5px}
+  }
+
+  /* ===== LOG-IN screen (pure violet) ===== */
+  .login{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:20px;
+    background:radial-gradient(circle at 30% 20%,#7563D1 0%,#5C4AB6 45%,#46379A 100%)}
+  .login-box{width:100%;max-width:340px;text-align:center;color:#fff}
+  .login-logo{height:58px;margin:0 auto 18px;display:block}
+  .login-title{font-weight:800;font-size:26px;letter-spacing:-.02em}
+  .login-sub{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#D9D3F5;margin:4px 0 26px}
+  .login label{display:block;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#E7E3FA;margin-bottom:8px}
+  .login-field{display:flex;align-items:center;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.35);border-radius:12px;padding:0 6px 0 14px;
+    max-width:230px;margin:0 auto;transition:border-color .15s,background .15s}
+  .login-field:focus-within{border-color:#C8E772;background:rgba(255,255,255,.18)}
+  .login-field input{flex:1;min-width:0;background:none;border:none;outline:none;color:#fff;font:inherit;font-size:20px;letter-spacing:4px;text-align:center;padding:11px 0}
+  .login-field input::placeholder{color:rgba(255,255,255,.45)}
+  .login-field button{background:none;border:none;color:#E7E3FA;font-size:16px;padding:6px;cursor:pointer}
+  #loginBtn{margin-top:16px;width:230px;padding:11px;border-radius:12px;border:none;background:#C8E772;color:#15131E;font-weight:800;font-size:15px;cursor:pointer}
+  #loginBtn:hover{background:#d6f08e}
+  #loginBtn:disabled{opacity:.7;cursor:wait}
+  .login-msg{min-height:20px;margin-top:12px;font-size:13px;color:#FFD1E6}
+  .login.shake .login-field{animation:shake .35s}
+  @keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+  /* header: who is logged in */
+  .userchip{display:flex;align-items:center;gap:8px;margin-left:18px;padding-left:18px;border-left:1px solid rgba(255,255,255,.3);color:#fff;font-size:13px}
+  .u-name{font-weight:700}
+  .u-role{font-size:10.5px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;background:#C8E772;color:#15131E;border-radius:4px;padding:2px 6px}
+  .u-role:empty{display:none}
+  #btnAdmins{background:#C8E772;border:1px solid #C8E772;color:#15131E;padding:5px 10px;font-size:12px;font-weight:700;border-radius:7px;margin-left:4px}
+  #btnAdmins:hover{background:#fff;border-color:#fff;color:var(--red)}
+  #btnLogout{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;padding:5px 10px;font-size:12px;border-radius:7px}
+  #btnLogout:hover{background:#fff;color:var(--red)}
+
+  /* ===== Employee view: slanted day labels above the dates ===== */
+  .eg thead tr.diag th{position:relative;top:auto;z-index:1;height:104px;padding:0;background:transparent !important;border:none;
+    vertical-align:bottom;overflow:visible;box-shadow:none}
+  .eg thead tr.dates th{top:0}
+  .eg thead tr.diag th.tot{background:transparent !important}
+  /* each label sits on a slanted colored band (like slanted Excel headers) */
+  .eg th.dg .band{position:absolute;left:0;bottom:0;width:100%;height:100%;transform-origin:left bottom;transform:skewX(-35deg);
+    border:1px solid rgba(21,19,30,.12);border-bottom:none;box-sizing:border-box}
+  /* label centered on its band: the band's middle point is half its height up and (52px x tan 35deg) = 36px to the right */
+  .eg th.dg span{position:absolute;left:calc(50% + 36px);bottom:52px;transform-origin:50% 50%;transform:translate(-50%,50%) rotate(-55deg);white-space:nowrap;
+    font-size:11px;font-weight:700;letter-spacing:.1px;text-transform:none;z-index:1}
+  .eg th.dg.reg .band{background:#F3F1FA}  .eg th.dg.reg span{color:#8A85A3;font-weight:600}
+  .eg th.dg.off .band{background:var(--red)} .eg th.dg.off span{color:#fff}
+  .eg th.dg.hol .band{background:var(--gold)} .eg th.dg.hol span{color:#fff;font-weight:800}
+  .eg th.dg.ev .band{background:var(--sage)} .eg th.dg.ev span{color:#15131E;font-weight:800}
+  .eg th.dg.pend .band{outline:2px dashed #fff;outline-offset:-4px}
+  .eg-wrap{padding-top:0}
+  .eg.withdiag{width:calc(100% - 36px)}   /* room for the last slanted label, so no sideways scroll bar */
+
+  .refresh-btn{margin-left:auto;font-size:12px;font-weight:700;padding:5px 11px;border-radius:7px;background:var(--red);border-color:var(--red);color:#fff;white-space:nowrap}
+  .refresh-btn:hover{background:#4a3a9c;border-color:#4a3a9c;color:#fff}
+  .diag-btn{margin-left:6px;font-size:12px;font-weight:700;padding:5px 11px;border-radius:7px;color:var(--red);border-color:var(--red);white-space:nowrap}
+  .diag-btn.on{background:var(--red);color:#fff}
+
+  /* ===== Tentative leaves (from the notes) ===== */
+  .eg thead th.tenh{background:#B5703B;background:repeating-linear-gradient(135deg,var(--gold),var(--gold) 6px,#C9668F 6px,#C9668F 12px)}
+  .eg td.tenc{background:#FDF3F7;border-left:2px dashed var(--gold)}
+  /* TEN column: same width as a day column (auto), chips sized like the day chips */
+  .eg td.tenc .code{display:block;margin:2px auto;width:fit-content;max-width:100%;white-space:nowrap}
+  .eg th.dg.ten .band{background:repeating-linear-gradient(90deg,var(--gold),var(--gold) 6px,#C9668F 6px,#C9668F 12px)}
+  .eg th.dg.ten span{color:#fff;font-weight:800}
+  #sumWrap th.tenhd{color:var(--gold)}
+  #sumWrap td.tenv{color:var(--gold);font-weight:700;background:#FDF3F7}
+  #sumWrap td.tenv.zero{color:#c4bdac;font-weight:400}
+  .ten-dt{color:var(--gold) !important;font-weight:700;font-style:italic}
+  .badge.ten-b{outline:1.5px dashed rgba(255,255,255,.9);outline-offset:-3px}
+
+  .eg tfoot td.tot.grand{background:var(--red) !important;color:#fff !important;font-size:13px;font-weight:800}
+
+  /* ===== THEME overrides (violet / lime / pink / ink) ===== */
+  .titles h1,.card-h h2,.cf h4,.modal-h h3{font-weight:800;letter-spacing:-.02em}
+  .titles h1{font-size:25px}
+  .titles p{letter-spacing:.6px}
+  header{background:var(--red);border-bottom:5px solid var(--sage)}
+  .mark span{background:var(--sage)}
+  .card,.filters{border-radius:14px}
+  .dow{background:var(--charcoal)}.dow.we{background:var(--red)}
+  .eg thead th.we{background:var(--red)}.eg thead th.hol{background:var(--gold)}
+  .eg thead th.today{background:var(--sage);color:var(--charcoal)}
+  .day.evd,.eg td.evd{background:#EEF6D3}
+  .day.evd{box-shadow:inset 0 3px 0 var(--sage)}
+  .tag.ev{background:var(--sage);color:var(--charcoal)}
+  .lockbadge{background:var(--charcoal)}
+  .save-btn:disabled{background:#ECE8F7;border-color:#ECE8F7;color:#9C97B3}
+  .seg button.on{background:var(--red)}
+  .modal-h{background:var(--red);border-bottom:4px solid var(--sage)}
+  .exp-btn{border-color:var(--red);color:var(--red)}
+  .exp-btn:hover{background:var(--red);color:#fff}
+  .note{border-left-color:var(--gold);background:var(--gold-soft)}
+  .eg td.tot,.eg th.tot,.eg tfoot td,.eg tfoot td.nm,th,tfoot td{background:#F3F1FA}
+  .eg thead th.tot{background:var(--charcoal)}
+  .eg td.tot{color:var(--red)}
+  body:not(.viewonly) .day:not(.nopop):hover,body:not(.viewonly) .eg td.c:not(.nopop):hover,tbody tr:hover{background:#FAF8FF}
+  .exp-opt:hover{background:#FAF8FF}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head-row">
+    <!-- COMPANY LOGO: Hann Resorts horizontal logo in white, built into this page (no outside link needed).
+         If it cannot show, the 3 bars show instead. -->
+    <img class="logo" src="data:image/png;base64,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"
+         alt="Hann Resorts" onerror="this.style.display='none';document.getElementById('markFallback').style.display='flex';">
+    <span class="logo-div"></span>
+    <div class="mark" id="markFallback" style="display:none"><span></span><span></span><span></span></div>
+    <div class="titles">
+      <h1>TFMRC Leave Monitoring</h1>
+      <p>Treasury and Financial Management Reporting and Compliance</p>
+    </div>
+    <div class="updated" id="updated"></div>
+    <div class="userchip" id="userChip" style="display:none">
+      <span class="u-name" id="uName"></span><span class="u-role" id="uRole"></span>
+      <button id="btnAdmins" title="Give or remove Admin access" style="display:none">Assign an Admin</button>
+      <button id="btnLogout" title="Log out">Log out</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- FILTERS -->
+  <div class="filters">
+    <div class="f"><label for="selMonth">Month</label><select id="selMonth"></select></div>
+    <div class="f"><label for="selYear">Year</label><select id="selYear"></select></div>
+    <div class="f emp"><label for="selEmp">Employee</label><select id="selEmp"></select></div>
+    <div class="f savebox" id="saveBox" style="display:none">
+      <label id="saveLbl">No unsaved changes</label>
+      <div class="savebtns">
+        <button class="save-btn" id="btnSave" disabled>&#10003; Save Changes</button>
+        <button id="btnDiscard" style="display:none" title="Undo all unsaved changes">Discard</button>
+        <button id="btnLock" class="lock-btn" title="Protect this month's sheet">&#128274; Lock In</button>
+        <button id="btnExport" class="exp-btn" title="Download as an Excel file">&#11015; Export</button>
+      </div>
+    </div>
+    <div class="btns">
+      <div class="seg viewseg" title="Change view"><button id="vCal" class="on">&#128197; Calendar</button><button id="vEmp">&#128101; Employee</button></div>
+      <button id="btnPrev" title="Previous month">&#8249; Prev</button>
+      <button id="btnNext" title="Next month">Next &#8250;</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <!-- CALENDAR -->
+    <div class="card">
+      <div class="card-h"><h2 id="calTitle">Calendar</h2><span class="sub" id="calSub"></span>
+        <button class="refresh-btn" id="btnRefresh" title="Re-read the Google Sheet (e.g. after someone edited it directly) and update everyone">&#8635; Refresh</button>
+        <button id="btnDiag" class="diag-btn" style="display:none" title="Show or hide the day labels above the dates">&#9662; Show day labels</button></div>
+      <div id="calWrap"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+
+    <!-- SIDE -->
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="card">
+        <div class="card-h"><h2>Leave Summary</h2><span class="sub" id="sumSub"></span></div>
+        <div class="tbl-wrap" id="sumWrap"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-h"><h2>Leave List</h2><span class="sub" id="listSub"></span></div>
+        <div class="list" id="leaveList"></div>
+      </div>
+
+      <div class="card notes-card">
+        <div class="card-h"><h2>Notes</h2><span class="sub" style="white-space:nowrap">Tentative leaves</span><span class="mn-btns"><button id="mnClearAll" class="mn-add mn-clr" style="display:none">Clear all</button><button id="mnAdd" class="mn-add" style="display:none">+ Add note</button></span></div>
+        <div class="notes" id="notes"></div>
+      </div>
+    </div>
+  </div>
+  <footer>Live view of the TFMRC monthly work schedule &middot; changes from others appear automatically. Half-day leaves count as 0.5 day.</footer>
+</main>
+
+<!-- DAY DETAILS -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <div class="modal-h"><h3 id="mTitle"></h3><button id="mClose" aria-label="Close">&times;</button></div>
+    <div class="modal-b" id="mBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"><button id="toastClose" aria-label="Close">&times;</button><div id="toastBody"></div></div>
+
+<!-- LOG-IN SCREEN -->
+<div class="login" id="loginScreen" style="display:none">
+  <div class="login-box">
+    <img class="login-logo" id="loginLogo" alt="Hann Resorts">
+    <div class="login-title">TFMRC Leave Monitoring</div>
+    <div class="login-sub">Treasury and Financial Management Reporting and Compliance</div>
+    <form id="loginForm" autocomplete="off">
+      <label for="empNo">Employee No.</label>
+      <div class="login-field">
+        <input id="empNo" type="password" inputmode="numeric" placeholder="&bull;&bull;&bull;&bull;&bull;" maxlength="20">
+        <button type="button" id="empShow" title="Show / hide">&#128065;</button>
+      </div>
+      <button type="submit" id="loginBtn">Log in</button>
+      <div class="login-msg" id="loginMsg"></div>
+    </form>
+  </div>
+</div>
+
+<div class="loading" id="loading"><div class="spin"></div><div>Loading the schedule…</div></div>
+
+<script>
+  /* ================= SETTINGS ================= */
+  var TYPE_COLORS = {
+    'VL':'#5C4AB6', 'VL-HD':'#8576D4', 'ML':'#3B2D84', 'CTO':'#D9578F', 'CTO-HD':'#E77FB0',
+    'LWOP':'#15131E', 'LWOP-HD':'#5A5766', 'SL':'#6E9A1E', 'SL-HD':'#93BD3A'
+  };
+  var OTHER_COLOR = '#7a7a7a';
+  var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var MAX_CHIPS = 5;
+  // Employee view: show the first name under each picture (false = picture only, full name on hover)
+  var AVATAR_SHOW_NAME = true;
+  var AVATAR_COLORS = ['#5C4AB6','#D9578F','#15131E','#6E9A1E','#8576D4','#3B2D84','#E77FB0','#5A5766','#93BD3A'];
+  /* ============================================ */
+
+  // DATA grows as months are loaded
+  var DATA = null;
+  var loaded = {};    // 'yyyy-MM' -> true when that month is loaded
+  var loading = {};   // 'yyyy-MM' -> true while it is being loaded
+  var state = { y:null, m:null, emp:'ALL', type:'ALL', sumMode:'month', view:'emp', showDiag:false };   // day labels hidden by default   // Employee view is the default
+  // who "Plot a Leave" is for: the employee clicked in Employee view, otherwise the Employee dropdown
+  var plotEmp = null;
+  function plotName(){
+    if (DATA && DATA.user && !DATA.user.admin) return normName(DATA.user.name);   // employees: always themselves
+    return plotEmp || state.emp;                                                    // admin: clicked row or dropdown
+  }
+  var empByKey = {}, holSet = {}, evMap = {};
+  var renderTimer = null;
+  var FORCE = false;  // true after Refresh: re-read each month instead of using the saved copy
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function pad(n){ return (n<10?'0':'')+n; }
+  function ym(y,m){ return y+'-'+pad(m+1); }
+  function color(code){ return TYPE_COLORS[code] || OTHER_COLOR; }
+  function val(code){ return DATA.halfDayCodes.indexOf(code) !== -1 ? 0.5 : 1; }
+  function fmtN(n){ return (Math.round(n*10)/10).toString(); }
+  function titleCase(s){ return s.toLowerCase().replace(/\b([a-zñ])/g,function(c){return c.toUpperCase();}); }
+  function shortName(n){
+    var p = titleCase(n).split(' ');
+    if (p.length < 2) return p[0];
+    return p.slice(0,-1).join(' ') + ' ' + p[p.length-1].charAt(0) + '.';
+  }
+  function niceDate(d){
+    var p = d.split('-'); var dt = new Date(+p[0], +p[1]-1, +p[2]);
+    return DOW[dt.getDay()] + ', ' + MONTHS[dt.getMonth()].slice(0,3) + ' ' + dt.getDate();
+  }
+  function isHolNote(t){ return !!t && /holiday/i.test(t); }
+
+  /* ---- unsaved changes: date -> note text ('' = clear). Shown on the page only until "Save Changes". ---- */
+  var pending = {};
+  function isPending(ds){ return Object.prototype.hasOwnProperty.call(pending, ds); }
+  // note shown for a day (unsaved change first, then what is in the sheet)
+  function effNote(ds){ return isPending(ds) ? pending[ds] : (evMap[ds] || ''); }
+  // is the day a holiday (unsaved change first, then the sheet)
+  // holiday names (labels only, not in the sheet): saved ones + unsaved ones
+  var holNameMap = {}, pendingHN = {};
+  function effHolName(ds){
+    if (Object.prototype.hasOwnProperty.call(pendingHN, ds)) return pendingHN[ds];
+    return holNameMap[ds] || '';
+  }
+  // text shown for a holiday: its name, or the note text, or "Holiday"
+  function holLabel(ds){ var n = effHolName(ds), t = effNote(ds); return n || (isHolNote(t) ? t : 'Holiday'); }
+
+  function effHol(ds){
+    if (isPending(ds)) { var p = pending[ds]; return isHolNote(p) || (p !== '' && !!holSet[ds]); }
+    return !!holSet[ds] || isHolNote(evMap[ds]);
+  }
+
+  /* ---- unsaved leaves: 'date|empKey' -> {d, key, name, code} (code '' = remove leave) ---- */
+  var pendingLeaves = {};
+  var monthEmps = {};
+  var lockedMonths = {};   // 'yyyy-MM' -> true when that month is locked in
+  function isLockedYm(k){ return !!lockedMonths[k]; }   // 'yyyy-MM' -> employee names in that month's sheet
+  /* ---- unsaved month notes ("Note:" section): id -> {ym, text, op:'add'|'remove'} ---- */
+  var pendingMN = {};
+  function mnId(ym, text, op){ return op + '|' + ym + '|' + text; }
+  function pendCount(){ return Object.keys(pending).length + Object.keys(pendingLeaves).length + Object.keys(pendingMN).length; }
+  // leaves as shown on the page: what is in the sheet, changed by the unsaved leaves
+  function allLeaves(){
+    var out = DATA.leaves.filter(function(l){ return !pendingLeaves[l.d + '|' + l.key]; });
+    Object.keys(pendingLeaves).forEach(function(k){
+      var p = pendingLeaves[k];
+      if (p.code) out.push({ d: p.d, key: p.key, code: p.code, pend: true });
+    });
+    return out.sort(function(a,b){ return a.d < b.d ? -1 : a.d > b.d ? 1 : 0; });
+  }
+  function savedLeave(ds, key){ return DATA.leaves.filter(function(l){ return l.d === ds && l.key === key; })[0]; }
+  function keyForName(name){
+    var ks = Object.keys(empByKey).filter(function(k){ return empByKey[k].names.some(function(n){ return normName(n) === name; }); });
+    return ks[0] || null;
+  }
+
+  // tags shown on a day: the note (holiday style if it says "Holiday"), or "Holiday" from HOL codes
+  function dayTags(ds){
+    var note = effNote(ds), h = '';
+    if (effHol(ds) && (effHolName(ds) || isHolNote(note))) h += '<span class="tag hol" title="'+esc(holLabel(ds))+'">'+esc(holLabel(ds))+'</span> ';
+    else {
+      if (effHol(ds)) h += '<span class="tag hol">'+esc(holLabel(ds))+'</span> ';
+      if (note) h += '<span class="tag ev" title="'+esc(note)+'">'+esc(note)+'</span> ';
+    }
+    if (isPending(ds)) h += '<span class="tag pend">' + (pending[ds] === '' ? 'Cleared · unsaved' : 'Unsaved') + '</span>';
+    return h;
+  }
+  function hasSheet(k){ return DATA.months.indexOf(k) !== -1; }
+  function yearMonths(y){ return DATA.months.filter(function(m){ return m.indexOf(y + '-') === 0; }); }
+  function yearPending(y){ return yearMonths(y).filter(function(m){ return !loaded[m]; }).length; }
+  function empList(){
+    return Object.keys(empByKey).map(function(k){ return empByKey[k]; })
+      .sort(function(a,b){ return (Number(a.no)||999) - (Number(b.no)||999) || a.name.localeCompare(b.name); });
+  }
+
+  function typeMatch(code){
+    var t = state.type;
+    if (t === 'ALL') return true;
+    if (t.indexOf('GROUP:') === 0) { var g = t.slice(6); return code === g || code.indexOf(g + '-') === 0; }
+    return code === t;
+  }
+  // the Employee dropdown works by NAME, so new employees in the Employee sheet work too.
+  // A schedule employee matches if any of their names (e.g. Reyes / Queen) is the selected name.
+  function normName(n){ return String(n || '').replace(/\s+/g, ' ').trim().toUpperCase(); }
+  function empMatch(key){
+    if (state.emp === 'ALL') return true;
+    var e = empByKey[key];
+    return !!e && e.names.some(function(n){ return normName(n) === state.emp; });
+  }
+  // names to look for in the Notes (selected name + other names of the same person)
+  function selectedNames(){
+    var names = [state.emp];
+    Object.keys(empByKey).forEach(function(k){
+      if (empMatch(k)) empByKey[k].names.forEach(function(n){ if (names.indexOf(normName(n)) === -1) names.push(normName(n)); });
+    });
+    return names;
+  }
+  // active employees from the Employee sheet (falls back to the schedule names if that sheet is missing)
+  function activeRoster(){
+    var r = (DATA.roster || []).filter(function(x){ return /^active$/i.test(String(x.status).trim()); })
+      .map(function(x){ return normName(x.name); });
+    if (!(DATA.roster || []).length) r = empList().map(function(e){ return normName(e.name); });
+    return r.filter(function(n, i){ return n && r.indexOf(n) === i; });
+  }
+  function filtered(prefix){
+    return allLeaves().filter(function(l){ return l.d.indexOf(prefix) === 0 && empMatch(l.key) && typeMatch(l.code); });
+  }
+
+  /* ================= LOADING ================= */
+  function showError(e){
+    $('loading').style.display = 'flex';
+    $('loading').innerHTML = '<div style="color:#5C4AB6;font-weight:700">Could not load the schedule.</div><div>'+esc(e && e.message || e)+'</div><button onclick="location.reload()">Try again</button>';
+  }
+
+  /* ================= SERVER (Apps Script Bridge) + DATABASE (Firebase) =================
+     - Reading: the schedule comes from Firebase (fast, live). Firebase holds a copy of every month sheet.
+     - Saving, Lock In, Add a Sheet, Assign an Admin, Export: done by Apps Script on the Google Sheet
+       (the sheet stays the master copy with its own format), then the updated months are written to Firebase
+       so everyone sees them right away.
+     - Refresh: re-reads the Google Sheet and updates Firebase (e.g. after someone edits the sheet by hand). */
+  var CFG = window.TFMRC_CONFIG || {};
+  function bridgeP(fn, args){
+    var url = String(CFG.bridgeUrl || '');
+    if (!/^https:\/\/script\.google\.com\//.test(url)) return Promise.reject(new Error('The Apps Script link (bridgeUrl) is not set in config.js yet.'));
+    return fetch(url, { method: 'POST', body: JSON.stringify({ key: CFG.bridgeKey || '', fn: fn, args: args || [] }) })
+      .catch(function(){ throw new Error('Could not reach the Apps Script helper. Check your internet connection, and that it is deployed with "Who has access: Anyone".'); })
+      .then(function(res){ return res.json().catch(function(){ throw new Error('The Apps Script helper did not answer properly. Re-check its deployment (Execute as: Me · Who has access: Anyone).'); }); })
+      .then(function(j){ if (!j || !j.ok) throw new Error((j && j.error) || 'Apps Script error.'); return j.result; });
+  }
+
+  function whenFB(){
+    if (window.FB) return Promise.resolve(window.FB);
+    if (window.FB_ERROR) return Promise.reject(new Error(window.FB_ERROR));
+    return new Promise(function(res, rej){
+      var t = setTimeout(function(){ rej(new Error('Could not load Firebase. Check your internet connection, then reload the page.')); }, 25000);
+      window.addEventListener('fb-ready', function(){ clearTimeout(t); window.FB ? res(window.FB) : rej(new Error(window.FB_ERROR || 'Firebase did not start.')); }, { once: true });
+    });
+  }
+  function fbMsg(e){
+    var c = String(e && e.code || '');
+    if (/permission-denied/.test(c)) return 'The database refused this request. Check the Firestore rules (setup guide).';
+    if (/resource-exhausted/.test(c)) return 'The free daily limit of the database has been reached. It resets at about 3–4 PM (Philippine time).';
+    return String(e && e.message || e);
+  }
+
+  // Firebase copy: FS.meta = lists (months, roster, leave types), FS.months[ym] = one month sheet
+  var FS = { meta: null, months: {} }, FS_ON = false, FS_FIRST = null, FS_UNSUB = [];
+  function fsStart(){
+    if (FS_FIRST) return FS_FIRST;
+    FS_FIRST = whenFB().then(function(F){
+      return new Promise(function(res, rej){
+        var waiting = 2, done = false;
+        var ready = function(){ if (--waiting === 0 && !done) { done = true; FS_ON = true; res(); } };
+        var fail = function(e){ if (!done) { done = true; FS_FIRST = null; FS_UNSUB.forEach(function(u){ try { u(); } catch (x) {} }); FS_UNSUB = []; rej(new Error(fbMsg(e))); } else showToast('<b style="color:#a3261b">Live updates stopped.</b><br>' + esc(fbMsg(e)), true); };
+        var firstMeta = true, firstMonths = true;
+        FS_UNSUB.push(F.onSnapshot(F.doc(F.db, 'lv_meta', 'main'), function(s){
+          FS.meta = s.exists() ? s.data() : null;
+          if (firstMeta) { firstMeta = false; ready(); return; }
+          liveMeta();
+        }, fail));
+        FS_UNSUB.push(F.onSnapshot(F.collection(F.db, 'lv_months'), function(snap){
+          var changed = [];
+          snap.docChanges().forEach(function(ch){
+            if (ch.type === 'removed') delete FS.months[ch.doc.id];
+            else { FS.months[ch.doc.id] = ch.doc.data(); changed.push(ch.doc.id); }
+          });
+          if (firstMonths) { firstMonths = false; ready(); return; }
+          liveMonths(changed);
+        }, fail));
+      });
+    });
+    return FS_FIRST;
+  }
+  // someone else saved: show it right away (unsaved changes on this page are kept)
+  function liveMonths(ids){
+    if (!DATA) return;
+    ids.forEach(function(k){ if (FS.months[k]) mergeMonth(FS.months[k]); });
+    scheduleRender();
+  }
+  function liveMeta(){
+    if (!DATA || !FS.meta) return;
+    var m = FS.meta;
+    if (m.months) DATA.months = m.months.slice();
+    if (m.roster) DATA.roster = m.roster;
+    if (m.halfDayCodes) DATA.halfDayCodes = m.halfDayCodes;
+    (m.types || []).forEach(function(t){ if (!DATA.types.some(function(x){ return x.code === t.code; })) DATA.types.push(t); });
+    DATA.generatedAt = m.syncedAt || DATA.generatedAt;
+    setUpdated();
+    scheduleRender();
+  }
+
+  // only the month fields are kept in Firebase (no undefined values)
+  function cleanMonth(m){
+    return JSON.parse(JSON.stringify({ ym: m.ym, employees: m.employees || [], leaves: m.leaves || [], holidays: m.holidays || [],
+      events: m.events || [], notes: m.notes || [], locked: !!m.locked, holidayNames: m.holidayNames || {}, missing: !!m.missing }));
+  }
+  // write months (and optional list changes) to Firebase so everyone sees them
+  function writeMonths(arr, metaPatch){
+    arr = (arr || []).filter(function(m){ return m && m.ym && !m.missing; });
+    if (!arr.length && !metaPatch) return Promise.resolve();
+    return whenFB().then(function(F){
+      var b = F.writeBatch(F.db);
+      arr.forEach(function(m){ var c = cleanMonth(m); FS.months[m.ym] = c; b.set(F.doc(F.db, 'lv_months', m.ym), c); });
+      if (metaPatch) { b.set(F.doc(F.db, 'lv_meta', 'main'), metaPatch, { merge: true }); FS.meta = Object.assign({}, FS.meta || {}, metaPatch); }
+      return b.commit();
+    }).catch(function(e){ showToast('<b style="color:#a3261b">Saved to the sheet, but the live copy was not updated.</b><br>' + esc(fbMsg(e)) + '<br>Click Refresh to fix it.', true); });
+  }
+
+  // REFRESH: re-read the whole Google Sheet and update Firebase
+  function syncFromSheet(){
+    return bridgeP('getInitialData', [true, TOKEN]).then(function(d){
+      if (d.user) saveUser(d.user);
+      var rest = (d.months || []).filter(function(k){ return !d.first || k !== d.first.ym; });
+      var chunks = [];
+      for (var i = 0; i < rest.length; i += 24) chunks.push(rest.slice(i, i + 24));
+      return Promise.all(chunks.map(function(c){ return bridgeP('getMonthsData', [c, true, TOKEN]); })).then(function(parts){
+        var all = (d.first ? [d.first] : []);
+        parts.forEach(function(p){ all = all.concat(p || []); });
+        var meta = { months: d.months || [], types: d.types || [], halfDayCodes: d.halfDayCodes || [], roster: d.roster || [],
+                     noteMax: d.noteMax || 60, syncedAt: d.generatedAt || '' };
+        return whenFB().then(function(F){
+          var b = F.writeBatch(F.db), keep = {};
+          all.forEach(function(m){ var c = cleanMonth(m); keep[m.ym] = 1; FS.months[m.ym] = c; b.set(F.doc(F.db, 'lv_months', m.ym), c); });
+          Object.keys(FS.months).forEach(function(k){ if (!keep[k]) { b.delete(F.doc(F.db, 'lv_months', k)); delete FS.months[k]; } });   // sheet removed
+          b.set(F.doc(F.db, 'lv_meta', 'main'), meta);
+          FS.meta = meta;
+          return b.commit();
+        }).catch(function(e){ throw new Error(fbMsg(e)); });
+      });
+    });
+  }
+
+  // the logged-in person (kept in this browser tab with the log-in key)
+  function saveUser(u){ try { sessionStorage.setItem('tfmrcUser', JSON.stringify(u)); } catch (e) {} }
+  function loadUser(){ try { return JSON.parse(sessionStorage.getItem('tfmrcUser') || 'null'); } catch (e) { return null; } }
+  // quietly re-checks the log-in and role (e.g. after "Assign an Admin")
+  function refreshMe(){
+    if (!TOKEN) return;
+    bridgeP('whoAmI', [TOKEN]).then(function(u){
+      if (!u || !DATA) return;
+      var changed = !DATA.user || DATA.user.admin !== u.admin || DATA.user.viewOnly !== u.viewOnly;
+      saveUser(u); DATA.user = u; DATA.canEdit = !u.viewOnly;
+      if (changed) { showUserChip(); render(); }
+    }).catch(function(e){
+      var m = String(e && e.message || e);
+      if (m.indexOf('LOGIN:') !== -1) showLogin(m.replace(/^.*LOGIN:\s*/, ''));
+    });
+  }
+  function todayMnl(){ var d = new Date(Date.now() + 8 * 36e5); return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate()); }
+  function setUpdated(){ $('updated').innerHTML = 'Data as of<br><b>' + esc(DATA && DATA.generatedAt || '—') + '</b>'; }
+  function showUserChip(){
+    if (!DATA || !DATA.user) return;
+    $('userChip').style.display = 'flex';
+    $('uName').textContent = DATA.user.nickname || titleCase(DATA.user.name).split(' ')[0];
+    $('uName').title = titleCase(DATA.user.name);
+    $('uRole').textContent = DATA.user.admin ? 'Admin' : (DATA.user.viewOnly ? 'View only' : '');
+  }
+
+  /* ================= LOG IN / SESSION ================= */
+  var TOKEN = null;
+  try { TOKEN = sessionStorage.getItem('tfmrcToken'); } catch (e) {}
+
+  // every server call goes through api(): it adds the log-in key and handles an ended log-in
+  var API_FNS = ['getInitialData','getMonthData','getMonthsData','saveChanges','lockMonth','unlockMonth','exportExcel','addMonthSheet','getAdmins','setAdmin','whoAmI'];
+  function api(){
+    var ok = function(){}, fail = function(){};
+    var p = {
+      withSuccessHandler: function(f){ ok = f; return p; },
+      withFailureHandler: function(f){ fail = f; return p; }
+    };
+    API_FNS.forEach(function(fn){
+      p[fn] = function(){
+        var args = Array.prototype.slice.call(arguments); args.push(TOKEN);
+        bridgeP(fn, args).then(function(r){ try { ok(r); } catch (e) { console.error(e); } }, function(e){
+          var m = String(e && e.message || e);
+          if (m.indexOf('LOGIN:') !== -1) { showLogin(m.replace(/^.*LOGIN:\s*/, '')); return; }
+          fail(e);
+        });
+      };
+    });
+    return p;
+  }
+
+  function showLogin(msg){
+    TOKEN = null; try { sessionStorage.removeItem('tfmrcToken'); sessionStorage.removeItem('tfmrcUser'); } catch (e) {}
+    $('loading').style.display = 'none';
+    $('modalBg').classList.remove('show');
+    $('loginScreen').style.display = 'flex';
+    $('loginMsg').textContent = msg || '';
+    $('empNo').value = ''; $('loginBtn').disabled = false; $('loginBtn').textContent = 'Log in';
+    setTimeout(function(){ $('empNo').focus(); }, 50);
+  }
+
+  function doLogin(ev){
+    if (ev) ev.preventDefault();
+    var no = $('empNo').value.trim();
+    if (!no) { $('loginMsg').textContent = 'Enter your Employee No.'; return; }
+    $('loginBtn').disabled = true; $('loginBtn').textContent = 'Checking…'; $('loginMsg').textContent = '';
+    bridgeP('login', [no])
+      .then(function(r){
+        TOKEN = r.token; try { sessionStorage.setItem('tfmrcToken', TOKEN); } catch (e) {}
+        saveUser(r.user);
+        $('loginScreen').style.display = 'none';
+        state.y = null; pending = {}; pendingLeaves = {}; pendingMN = {}; pendingHN = {};
+        loadInitial(false);
+      })
+      .catch(function(e){
+        $('loginBtn').disabled = false; $('loginBtn').textContent = 'Log in';
+        $('loginMsg').textContent = String(e && e.message || e);
+        var L = $('loginScreen'); L.classList.remove('shake'); void L.offsetWidth; L.classList.add('shake');
+        $('empNo').select();
+      });
+  }
+
+  // after Log out: ask the page around the app (GitHub page) to close the browser tab.
+  // Browsers only allow this for tabs that were opened by a link/button (e.g. from the TFMRC Portal);
+  // otherwise the tab stays open on the log-in screen.
+  function closeTab(){
+    try { window.top.postMessage({ tfmrc: 'logout-close' }, '*'); } catch (e) {}
+    setTimeout(function(){ try { window.top.close(); } catch (e) {} }, 400);
+  }
+
+  function doLogout(){
+    var go = function(){
+      if (TOKEN) bridgeP('logout', [TOKEN]).catch(function(){});
+      pending = {}; pendingLeaves = {}; pendingMN = {}; pendingHN = {};
+      showLogin('You have logged out. You can now close this tab.');
+      closeTab();
+    };
+    if (pendCount()) {
+      confirmPop({ header: 'Log out', icon: '&#128682;', title: 'Log out with unsaved changes?',
+        text: 'Your ' + pendCount() + ' unsaved change(s) will be lost.', okLabel: 'Log out', okClass: 'save-btn', onOk: go });
+    } else go();
+  }
+
+  // true if a tentative note is about this person (first and last name in the text)
+  function noteAbout(text, name){
+    var t = String(text).toUpperCase(), p = String(name).toUpperCase().split(' ');
+    return !!name && t.indexOf(p[0]) !== -1 && t.indexOf(p[p.length-1]) !== -1;
+  }
+  // who is logged in
+  function ME(){ return DATA && DATA.user ? DATA.user : null; }
+  function isAdmin(){ return !!(ME() && ME().admin); }
+  function myName(){ return ME() ? normName(ME().name) : ''; }
+  function isMine(key){ var e = empByKey[key]; return !!e && e.names.some(function(n){ return normName(n) === myName(); }); }
+
+  // first load: everything comes from Firebase (instant). Refresh (force) re-reads the Google Sheet first.
+  // If Firebase is still empty (first time), the sheet is read once automatically.
+  function loadInitial(force){
+    $('loading').style.display = 'flex';
+    whenFB()
+      .then(function(){ return fsStart(); })
+      .then(function(){
+        if (force || !FS.meta || !(FS.meta.months || []).length) {
+          $('loading').querySelector('div:last-child').textContent = 'Reading the schedule sheet…';
+          return syncFromSheet();
+        }
+      })
+      .then(function(){
+        buildFromFS();
+        $('loading').style.display = 'none';
+        render();
+        if (!force) refreshMe();
+        if (force) showToast('<b>&#8635; Refreshed from the schedule sheet.</b><br>Everyone now sees the latest data.', false);
+      })
+      .catch(function(e){
+        var m = String(e && e.message || e);
+        if (m.indexOf('LOGIN:') !== -1) { showLogin(m.replace(/^.*LOGIN:\s*/, '')); return; }
+        showError(e);
+      });
+  }
+
+  function buildFromFS(){
+    var meta = FS.meta || {}, user = loadUser() || (DATA && DATA.user) || null;
+    DATA = { today: todayMnl(), generatedAt: meta.syncedAt || '', months: (meta.months || []).slice(),
+             types: (meta.types || []).map(function(t){ return { code: t.code, name: t.name }; }),
+             halfDayCodes: meta.halfDayCodes || [], canEdit: !!user && !user.viewOnly, user: user,
+             noteMax: meta.noteMax || 60, roster: meta.roster || [], leaves: [], notes: [] };
+    FORCE = false;
+    loaded = {}; loading = {}; empByKey = {}; holSet = {}; evMap = {};
+    DATA.months.forEach(function(k){ if (FS.months[k]) mergeMonth(FS.months[k]); });
+    setUpdated();
+    showUserChip();
+    if (state.y === null) {
+      // first month shown: the OLDEST month that is not locked in (if all are locked: the newest)
+      var pick = DATA.months.filter(function(k){ return FS.months[k] && !FS.months[k].locked; })[0] || DATA.months[DATA.months.length - 1] || DATA.today.slice(0,7);
+      state.y = +pick.slice(0,4); state.m = +pick.slice(5,7) - 1;
+    }
+  }
+
+  // load one month if not loaded yet
+  function loadMonth(k, force){
+    if (!hasSheet(k) || loading[k] || (loaded[k] && !force)) return;
+    loading[k] = true;
+    api()
+      .withSuccessHandler(function(m){ loading[k] = false; mergeMonth(m); writeMonths([m]); scheduleRender(); })
+      .withFailureHandler(function(e){ loading[k] = false; console.error(e); scheduleRender(); })
+      .getMonthData(k, !!(force || FORCE));
+  }
+
+  // load every month of a year that is not loaded yet
+  // SPEED: the rest of the year comes in ONE request (not one request per month).
+  // When that is done, every other month (other years too) is loaded the same way,
+  // so Next / Prev and changing the year never have to wait.
+  function loadYear(y, force){
+    // months not loaded yet (after Refresh, every month counts as not loaded):
+    // SPEED: this year AND the other years together in one request (the server reads them in one go)
+    var ks = DATA.months.filter(function(k){ return !loading[k] && !loaded[k]; });
+    ks.sort(function(a, b){ return (a.indexOf(y + '-') === 0 ? 0 : 1) - (b.indexOf(y + '-') === 0 ? 0 : 1); });   // this year first
+    if (!ks.length) return;
+    ks.forEach(function(k){ loading[k] = true; });
+    api()
+      .withSuccessHandler(function(arr){
+        ks.forEach(function(k){ loading[k] = false; });
+        (arr || []).forEach(mergeMonth);
+        writeMonths(arr || []);
+        scheduleRender();
+        loadOtherMonths(force);
+      })
+      .withFailureHandler(function(e){
+        ks.forEach(function(k){ loading[k] = false; });
+        console.error(e);
+        ks.forEach(function(k){ loadMonth(k, force); });     // fall back to one by one
+      })
+      .getMonthsData(ks, !!(force || FORCE));
+  }
+
+  // add one month's data into DATA (replaces that month if already there)
+  // every month of the other years, in ONE background request
+  function loadOtherMonths(force){
+    var ks = DATA.months.filter(function(k){ return !loading[k] && !loaded[k]; });
+    if (!ks.length) return;
+    ks.forEach(function(k){ loading[k] = true; });
+    api()
+      .withSuccessHandler(function(arr){
+        ks.forEach(function(k){ loading[k] = false; });
+        (arr || []).forEach(mergeMonth);
+        writeMonths(arr || []);
+        scheduleRender();
+      })
+      .withFailureHandler(function(e){ ks.forEach(function(k){ loading[k] = false; }); console.error(e); })
+      .getMonthsData(ks, !!(force || FORCE));
+  }
+
+  function mergeMonth(m){
+    var k = m.ym;
+    DATA.leaves = DATA.leaves.filter(function(l){ return l.d.indexOf(k) !== 0; }).concat(m.leaves);
+    DATA.notes = DATA.notes.filter(function(n){ return n.ym !== k; }).concat(m.notes);
+    Object.keys(holSet).forEach(function(d){ if (d.indexOf(k) === 0) delete holSet[d]; });
+    Object.keys(evMap).forEach(function(d){ if (d.indexOf(k) === 0) delete evMap[d]; });
+    m.holidays.forEach(function(d){ holSet[d] = true; });
+    m.events.forEach(function(e){ evMap[e.d] = e.label; });
+    Object.keys(holNameMap).forEach(function(d){ if (d.indexOf(k) === 0) delete holNameMap[d]; });
+    Object.keys(m.holidayNames || {}).forEach(function(d){ holNameMap[d] = m.holidayNames[d]; });
+    lockedMonths[k] = !!m.locked;
+    monthEmps[k] = m.employees.map(function(e){ return normName(e.name); });
+    m.employees.forEach(function(e){
+      var x = empByKey[e.key];
+      if (!x) x = empByKey[e.key] = { key:e.key, no:e.no, name:e.name, names:[], latestYm:'' };
+      if (x.names.indexOf(e.name) === -1) x.names.push(e.name);
+      if (k >= x.latestYm) { x.latestYm = k; x.name = e.name; }
+    });
+    m.leaves.forEach(function(l){
+      if (!DATA.types.some(function(t){ return t.code === l.code; })) DATA.types.push({ code:l.code, name:l.code });
+    });
+    loaded[k] = true;
+  }
+
+  function scheduleRender(){
+    clearTimeout(renderTimer);
+    renderTimer = setTimeout(render, 120);
+  }
+
+  /* ================= DROPDOWNS ================= */
+  function buildDropdowns(){
+    var years = {}; DATA.months.forEach(function(m){ years[m.slice(0,4)] = 1; }); years[state.y] = 1;
+    $('selYear').innerHTML = Object.keys(years).sort().map(function(y){ return '<option>'+y+'</option>'; }).join('');
+    $('selYear').value = state.y;
+
+    $('selMonth').innerHTML = MONTHS.map(function(n,i){
+      return '<option value="'+i+'">'+n+(hasSheet(ym(state.y,i))?'':' (no sheet)')+'</option>';
+    }).join('');
+    $('selMonth').value = state.m;
+
+    var active = activeRoster();
+    var eo = '<option value="ALL">All Active Employees ('+active.length+')</option>';
+    active.forEach(function(n){ eo += '<option value="'+esc(n)+'">'+esc(titleCase(n))+'</option>'; });
+    // someone picked from the Leave Summary who is not active: show them too
+    if (state.emp !== 'ALL' && active.indexOf(state.emp) === -1) {
+      eo += '<option value="'+esc(state.emp)+'">'+esc(titleCase(state.emp))+' (not active)</option>';
+    }
+    $('selEmp').innerHTML = eo;
+    $('selEmp').value = state.emp;
+
+  }
+
+  /* ================= RENDER ================= */
+  function render(){
+    updateSaveBar();
+    var k = ym(state.y, state.m);
+    loadMonth(k);            // the month on screen comes first
+    loadYear(state.y);       // then the rest of that year in the background
+    buildDropdowns();
+    renderLegend();
+    renderCalendar();
+    renderSummary();
+    renderList();
+    renderNotes();
+  }
+
+  function monthBusy(){ var k = ym(state.y, state.m); return hasSheet(k) && !loaded[k]; }
+
+  function renderLegend(){
+    var h = DATA.types.map(function(t){ return '<span><i style="background:'+color(t.code)+'"></i>'+esc(t.code)+' – '+esc(t.name)+'</span>'; }).join('');
+    h += '<span><i style="background:var(--hol);border:1px solid #e3c2a5"></i>Holiday</span><span><i style="background:#EEF6D3;border:1px solid var(--sage)"></i>Event / note</span><span><i style="background:var(--weekend);border:1px solid #ddd"></i>Weekend</span>';
+    $('legend').innerHTML = h;
+  }
+
+  function renderCalendar(){
+    $('vCal').className = state.view === 'cal' ? 'on' : '';
+    $('vEmp').className = state.view === 'emp' ? 'on' : '';
+    if (state.view !== 'emp') $('btnDiag').style.display = 'none';
+    if (state.view === 'emp') { renderEmpView(); return; }
+    var key = ym(state.y, state.m);
+    $('calTitle').innerHTML = esc(MONTHS[state.m] + ' ' + state.y) + (isLockedYm(key) ? '<span class="lockbadge">&#128274; Locked</span>' : '');
+    var sheet = hasSheet(key);
+    $('calSub').textContent = sheet && DATA.canEdit ? 'Click a day to see who is on leave' : '';
+
+    var head = DOW.map(function(d,i){ return '<div class="dow'+(i===0||i===6?' we':'')+'">'+d+'</div>'; }).join('');
+    if (!sheet) {
+      $('calWrap').innerHTML = '<div class="cal">'+head+'</div>' + noSheetHtml(); bindAddSheet();
+      return;
+    }
+    if (!loaded[key]) {
+      $('calWrap').innerHTML = '<div class="cal">'+head+'</div><div class="nosheet"><div class="spin" style="margin:0 auto 10px"></div>Loading '+MONTHS[state.m]+' '+state.y+'…</div>';
+      return;
+    }
+
+    var byDay = {};
+    filtered(key).forEach(function(l){ (byDay[l.d] = byDay[l.d] || []).push(l); });
+
+    var first = new Date(state.y, state.m, 1).getDay();
+    var days = new Date(state.y, state.m + 1, 0).getDate();
+    var cells = '';
+    for (var i = 0; i < first; i++) cells += '<div class="day out"></div>';
+    for (var d = 1; d <= days; d++) {
+      var ds = key + '-' + pad(d);
+      var dow = (first + d - 1) % 7;
+      var note = effNote(ds), hol = effHol(ds);
+      var cls = 'day' + (dow===0||dow===6 ? ' we' : '') + (hol ? ' hol' : (note ? ' evd' : '')) + (isPending(ds) ? ' pend' : '') + (ds === DATA.today ? ' today' : '');
+      var list = (byDay[ds] || []).sort(function(a,b){ return empByKey[a.key].name.localeCompare(empByKey[b.key].name); });
+      var total = list.reduce(function(s,l){ return s + val(l.code); }, 0);
+      if (dow===0||dow===6) cls += ' nopop';
+      var h = '<div class="'+cls+'" data-d="'+ds+'"><div class="dnum">'+d+(list.length?'<span class="cnt" title="'+fmtN(total)+' leave day(s)">'+list.length+'</span>':'')+'</div>';
+      h += dayTags(ds);
+      if (list.length) {
+        h += '<div class="chips">';
+        list.slice(0, MAX_CHIPS).forEach(function(l){
+          var c = color(l.code);
+          h += '<div class="chip'+(l.pend?' pchip':'')+'" style="--c:'+c+';border-left-color:'+c+';background:'+c+'1a" title="'+esc(titleCase(empByKey[l.key].name))+' – '+esc(l.code)+'"><b style="color:'+c+'">'+esc(l.code)+'</b>'+esc(shortName(empByKey[l.key].name))+'</div>';
+        });
+        if (list.length > MAX_CHIPS) h += '<div class="more">+'+(list.length-MAX_CHIPS)+' more</div>';
+        h += '</div>';
+      }
+      cells += h + '</div>';
+    }
+    var tail = (7 - (first + days) % 7) % 7;
+    for (var j = 0; j < tail; j++) cells += '<div class="day out"></div>';
+    $('calWrap').innerHTML = '<div class="cal">' + head + cells + '</div>';
+
+    Array.prototype.forEach.call(document.querySelectorAll('.day[data-d]'), function(el){
+      el.addEventListener('click', function(){ plotEmp = null; openDay(el.getAttribute('data-d')); });
+    });
+  }
+
+  /* ================= ADD A SHEET (only when the month has no sheet) ================= */
+  function templateFor(k){
+    var before = DATA.months.filter(function(m){ return m < k; });
+    var t = before.length ? before[before.length - 1] : DATA.months[0];
+    return t ? MONTHS[+t.slice(5)-1].slice(0,3) + ' ' + t.slice(0,4) : '';
+  }
+  function noSheetHtml(){
+    var k = ym(state.y, state.m), label = MONTHS[state.m] + ' ' + state.y;
+    var h = '<div class="nosheet">There is no schedule sheet for <b>' + esc(label) + '</b> yet.';
+    if (isAdmin() && DATA.months.length) {
+      h += '<br><button class="primary add-sheet" id="btnAddSheet">&#10133; Add a Sheet</button>'
+         + '<small>Copies the ' + esc(templateFor(k)) + ' sheet and sets it up for ' + esc(label) + '.</small>';
+    } else if (!isAdmin()) {
+      h += '<small>Please ask your Admin to add this sheet.</small>';
+    }
+    return h + '</div>';
+  }
+  function bindAddSheet(){
+    if (!$('btnAddSheet')) return;
+    $('btnAddSheet').addEventListener('click', function(){
+      var k = ym(state.y, state.m), label = MONTHS[state.m] + ' ' + state.y, nm = MONTHS[state.m].slice(0,3) + ' ' + state.y;
+      var days = new Date(state.y, state.m + 1, 0).getDate();
+      confirmPop({
+        header: 'Add a Sheet', icon: '&#128197;',
+        title: 'Add the "' + nm + '" sheet?',
+        text: 'A new sheet will be made from <b>' + esc(templateFor(k)) + '</b> (same layout, format, legend and employees).',
+        points: ['Dates set for ' + esc(label) + ' (' + days + ' days), with day names and REG / DAY OFF filled in automatically.',
+                 'Leaves, holidays (HOL), day notes and tentative notes are cleared.',
+                 'Holidays can then be added with <b>Add a Note</b> &rarr; Holiday.'],
+        okLabel: '&#10133; Add Sheet',
+        onOk: function(){ doAddSheet(k, nm); }
+      });
+    });
+  }
+  function doAddSheet(k, nm){
+    var b = $('btnAddSheet'); if (b) { b.disabled = true; b.innerHTML = 'Adding the sheet…'; }
+    api()
+      .withSuccessHandler(function(d){
+        DATA.months = d.months;
+        mergeMonth(d);
+        writeMonths([d], { months: d.months });
+        render();
+        showToast('<b>&#9989; "' + esc(d.sheetName) + '" sheet added.</b><br>Copied from ' + esc(d.from) + ' and set up for ' + esc(MONTHS[state.m] + ' ' + state.y) + '.', false);
+      })
+      .withFailureHandler(function(e){
+        render();
+        showToast('<b style="color:#a3261b">Could not add the sheet.</b><br>' + esc(e && e.message || e), true);
+      })
+      .addMonthSheet(k);
+  }
+
+  /* ================= TENTATIVE LEAVES (page only) =================
+     Read from the tentative notes, e.g. "For Ms. Mary Ann Atanacio – One (1) planned LWOP in December ...":
+       employee  = first + last name found in the note
+       days      = the number in brackets "(1)", or the word One/Two/... ; 1 if none
+       leave     = the code after "planned" (VL, CTO, LWOP ...), or any leave code in the note
+     Unsaved notes count; notes marked to be cleared don't. Nothing is written to the sheet. */
+  var NUM_WORD = { one:1, two:2, three:3, four:4, five:5, six:6, seven:7, eight:8, nine:9, ten:10, half:0.5 };
+  function tentativeFor(prefix){
+    var texts = [];
+    DATA.notes.forEach(function(n){
+      if (n.ym.indexOf(prefix) === 0 && !pendingMN[mnId(n.ym, n.text, 'remove')]) texts.push({ ym: n.ym, text: n.text, pend: false });
+    });
+    Object.keys(pendingMN).forEach(function(id){
+      var p = pendingMN[id];
+      if (p.op === 'add' && p.ym.indexOf(prefix) === 0) texts.push({ ym: p.ym, text: p.text, pend: true });
+    });
+    var codes = DATA.types.map(function(t){ return t.code; }).sort(function(a, b){ return b.length - a.length; });
+    var out = [];
+    texts.forEach(function(x){
+      var key = null;
+      Object.keys(empByKey).some(function(k){
+        if (empByKey[k].names.some(function(n){ return noteAbout(x.text, normName(n)); })) { key = k; return true; }
+        return false;
+      });
+      if (!key) return;                                         // no employee found in the note
+      var up = x.text.toUpperCase();
+      var m = up.match(/PLANNED\s+([A-Z][A-Z\-]*)/);
+      var code = m && codes.indexOf(m[1]) !== -1 ? m[1] : null;
+      if (!code) codes.some(function(c){ if (new RegExp('\\b' + c.replace('-', '\\-') + '\\b').test(up)) { code = c; return true; } return false; });
+      var n = 1, mn = x.text.match(/\((\d+(?:\.\d+)?)\)/);
+      if (mn) n = parseFloat(mn[1]);
+      else { var w = x.text.toLowerCase().match(/\b(one|two|three|four|five|six|seven|eight|nine|ten|half)\b/); if (w) n = NUM_WORD[w[1]]; }
+      out.push({ ym: x.ym, key: key, code: code || 'TEN', n: n, days: n * (code ? val(code) : 1), text: x.text, pend: x.pend });
+    });
+    return out.filter(function(t){ return empMatch(t.key); });
+  }
+  function tenLabel(t){ return (t.n !== 1 ? fmtN(t.n) + ' ' : '') + t.code; }
+
+  /* ================= EMPLOYEE VIEW =================
+     employees down the left, dates across the top, leave codes in the cells (like the sheet) */
+  // the employee's row in the Employee sheet (photo, nickname)
+  function rosterOf(e){
+    return (DATA.roster || []).filter(function(x){ return e.names.some(function(n){ return normName(n) === normName(x.name); }); })[0] || null;
+  }
+  // picture of an employee: photo from the Employee sheet, or colored initials if none / not loading
+  function avatarHtml(e){
+    var parts = titleCase(e.name).split(' '), ini = parts[0].charAt(0) + parts[parts.length-1].charAt(0);
+    var bg = AVATAR_COLORS[(Number(e.no) || e.name.length) % AVATAR_COLORS.length];
+    var r = (DATA.roster || []).filter(function(x){ return e.names.some(function(n){ return normName(n) === normName(x.name); }) && x.photo; })[0];
+    var img = r ? '<img src="' + esc(r.photo) + '" alt="" referrerpolicy="no-referrer" onerror="this.remove()">' : '';
+    return '<span class="av" style="background:' + bg + '">' + ini + img + '</span>';
+  }
+  // the picture covers the initials; if the photo fails to load it is removed and the initials show
+  function renderEmpView(){
+    var key = ym(state.y, state.m);
+    $('btnDiag').style.display = hasSheet(key) && loaded[key] ? '' : 'none';
+    $('btnDiag').innerHTML = state.showDiag ? '&#9652; Hide day labels' : '&#9662; Show day labels';
+    $('btnDiag').className = 'diag-btn' + (state.showDiag ? ' on' : '');
+    $('calTitle').innerHTML = esc(MONTHS[state.m] + ' ' + state.y) + (isLockedYm(key) ? '<span class="lockbadge">&#128274; Locked</span>' : '');
+    if (!hasSheet(key)) { $('calSub').textContent = ''; $('calWrap').innerHTML = noSheetHtml(); bindAddSheet(); return; }
+    if (!loaded[key]) { $('calSub').textContent = ''; $('calWrap').innerHTML = '<div class="nosheet"><div class="spin" style="margin:0 auto 10px"></div>Loading '+MONTHS[state.m]+' '+state.y+'…</div>'; return; }
+    $('calSub').textContent = DATA.canEdit ? 'Click a cell to plot a leave or add a note' : '';
+
+    var days = new Date(state.y, state.m + 1, 0).getDate();
+    var dsList = [];
+    for (var d = 1; d <= days; d++) dsList.push(key + '-' + pad(d));
+
+    // employees in this month's sheet (order by No.), filtered by the Employee dropdown
+    var rows = (monthEmps[key] || []).map(function(n){ return keyForName(n); })
+      .filter(function(k, i, a){ return k && a.indexOf(k) === i && empMatch(k); })
+      .map(function(k){ return empByKey[k]; })
+      .sort(function(a,b){ return (Number(a.no)||999) - (Number(b.no)||999) || a.name.localeCompare(b.name); });
+
+    var byCell = {};
+    allLeaves().forEach(function(l){ if (l.d.indexOf(key) === 0) byCell[l.d + '|' + l.key] = l; });
+
+    // label under the picture: first name; if two people share it, first two names (Mary Ann / Mary Nicole)
+    var firstCount = {};
+    rows.forEach(function(e){ var f = titleCase(e.name).split(' ')[0]; firstCount[f] = (firstCount[f] || 0) + 1; });
+    var label = function(e){
+      var ro = rosterOf(e);
+      if (ro && ro.nickname) return ro.nickname;                       // nickname from the Employee sheet
+      var p = titleCase(e.name).split(' ');
+      return firstCount[p[0]] > 1 && p.length > 2 ? p[0] + ' ' + p[1] : p[0];
+    };
+
+    var h = '<div class="eg-wrap"><table class="eg' + (AVATAR_SHOW_NAME ? ' withname' : '') + (state.showDiag ? ' withdiag' : '') + '"><thead>';
+
+    // slanted labels above the dates: Regular / holiday name / Day-off / event or note (Show / Hide button)
+    if (state.showDiag) {
+    h += '<tr class="diag"><th class="nm avc"></th>';
+    dsList.forEach(function(ds){
+      var dow = new Date(+ds.slice(0,4), +ds.slice(5,7)-1, +ds.slice(8,10)).getDay();
+      var note = effNote(ds), hol = effHol(ds), kind, text;
+      if (hol)                        { kind = 'hol'; text = holLabel(ds); }
+      else if (note)                  { kind = 'ev';  text = note; }
+      else if (dow === 0 || dow === 6){ kind = 'off'; text = 'Day-off'; }
+      else                            { kind = 'reg'; text = 'Regular'; }
+      var short = text.length > 18 ? text.slice(0, 17) + '…' : text;
+      h += '<th class="dg ' + kind + (isPending(ds) ? ' pend' : '') + '" title="' + esc(niceDate(ds) + ' – ' + text) + '"><i class="band"></i><span>' + esc(short) + '</span></th>';
+    });
+    h += '<th class="dg ten" title="Tentative leaves (from the notes)"><i class="band"></i><span>Tentative leave</span></th>';
+    h += '<th class="tot"></th></tr>';
+    }
+
+    h += '<tr class="dates"><th class="nm avc" title="Employee">&#128100;</th>';
+    dsList.forEach(function(ds){
+      var dt = new Date(+ds.slice(0,4), +ds.slice(5,7)-1, +ds.slice(8,10)), dow = dt.getDay();
+      var note = effNote(ds), hol = effHol(ds);
+      var isToday = ds === DATA.today;
+      var cls = (hol ? 'hol' : (dow===0||dow===6 ? 'we' : '')) + (note && !hol ? ' evh' : '') + (isToday ? ' today' : '');
+      h += '<th class="'+cls+'" title="'+esc((isToday ? 'Today · ' : '') + niceDate(ds) + (note ? ' – ' + note : (hol ? ' – Holiday' : '')))+'">'+dt.getDate()+'<small>'+(isToday ? 'Today' : DOW[dow].charAt(0))+'</small></th>';
+    });
+    h += '<th class="tenh" title="Tentative leaves (from the notes)">TEN<small>&nbsp;</small></th>';
+    h += '<th class="tot">Total</th></tr></thead><tbody>';
+
+    var tens = tentativeFor(key), tenBy = {}, tenCount = 0;
+    tens.forEach(function(t){ (tenBy[t.key] = tenBy[t.key] || []).push(t); });
+
+    var colTot = {}, grandTot = 0;
+    rows.forEach(function(e){
+      var tot = 0, nameN = normName(e.name);
+      var ro = rosterOf(e), tip = titleCase(e.name) + (ro && ro.nickname ? ' (' + ro.nickname + ')' : '');
+      h += '<tr'+(plotEmp === nameN ? ' class="selrow"' : '')+'><td class="nm avc" title="'+esc(tip)+'">'+avatarHtml(e)
+         + (AVATAR_SHOW_NAME ? '<small>'+esc(label(e))+'</small>' : '')+'</td>';
+      dsList.forEach(function(ds){
+        var dow = new Date(+ds.slice(0,4), +ds.slice(5,7)-1, +ds.slice(8,10)).getDay();
+        var we = dow === 0 || dow === 6, hol = effHol(ds), note = effNote(ds);
+        var l = byCell[ds + '|' + e.key];
+        var cls = 'c' + (hol ? ' hol' : (we ? ' we' : (note ? ' evd' : ''))) + (ds === DATA.today ? ' today' : '')
+                + (we || (!isAdmin() && !isMine(e.key)) ? ' nopop' : '');   // day-off, or another employee's row (non-admin)
+        var inner = '';
+        if (l) {
+          tot += val(l.code); colTot[ds] = (colTot[ds] || 0) + 1;
+          var t = DATA.types.filter(function(x){ return x.code === l.code; })[0];
+          inner = '<span class="code'+(l.pend?' p':'')+(l.code.length > 3 ? ' sm' : '')+'" style="background:'+color(l.code)+'" title="'+esc(titleCase(e.name)+' – '+(t ? t.name : l.code)+(l.pend?' (unsaved)':''))+'">'+esc(l.code)+'</span>';
+        } else if (hol) inner = '<span class="hl">HOL</span>';
+        else if (we) inner = '<span class="off">OFF</span>';
+        h += '<td class="'+cls+'" data-d="'+ds+'" data-n="'+esc(nameN)+'">'+inner+'</td>';
+      });
+      // tentative leaves of this employee (from the notes) - counted in the total
+      var tl = tenBy[e.key] || [];
+      if (tl.length) tenCount++;
+      h += '<td class="tenc">' + tl.map(function(t){
+        tot += t.days;
+        return '<span class="code ten' + (t.pend ? ' p' : '') + (tenLabel(t).length > 3 ? ' sm' : '') + '" style="background:' + color(t.code) + '" title="' + esc('Tentative' + (t.pend ? ' (unsaved): ' : ': ') + t.text) + '">' + esc(tenLabel(t)) + '</span>';
+      }).join('') + '</td>';
+      grandTot += tot;
+      h += '<td class="tot">'+(tot ? fmtN(tot) : '–')+'</td></tr>';
+    });
+    if (!rows.length) h += '<tr><td class="nm" colspan="'+(days+3)+'">No employees match the selected filter.</td></tr>';
+    h += '</tbody><tfoot><tr><td class="nm avc" title="Number of employees on leave">&Sigma;</td>';
+    dsList.forEach(function(ds){ h += '<td>'+(colTot[ds] || '')+'</td>'; });
+    // grand total: everyone's leave days this month (tentative included)
+    h += '<td>' + (tenCount || '') + '</td><td class="tot grand" title="Total leave days of everyone shown (tentative included)">' + (grandTot ? fmtN(grandTot) : '–') + '</td></tr></tfoot></table></div>';
+
+    // notes of the month under the grid
+    var nts = dsList.filter(function(ds){ return effNote(ds); });
+    if (nts.length) h += '<div class="eg-notes">' + nts.map(function(ds){
+      return '<span><b>' + esc(niceDate(ds).split(', ')[1]) + ':</b> ' + esc(effNote(ds)) + (isPending(ds) ? ' <span class="tag pend">Unsaved</span>' : '') + '</span>';
+    }).join('') + '</div>';
+
+    $('calWrap').innerHTML = h;
+    Array.prototype.forEach.call(document.querySelectorAll('.eg td.c'), function(td){
+      td.addEventListener('click', function(){
+        if (!isAdmin() && td.getAttribute('data-n') !== myName()) return;   // not admin: other employees' rows do nothing
+        plotEmp = td.getAttribute('data-n');
+        openDay(td.getAttribute('data-d'));
+      });
+    });
+  }
+
+  function renderSummary(){
+    var isYear = state.sumMode === 'year';
+    var prefix = isYear ? String(state.y) : ym(state.y, state.m);
+    $('sumSub').textContent = MONTHS[state.m] + ' ' + state.y;
+    if (!isYear && monthBusy()) { $('sumWrap').innerHTML = '<div class="empty" style="padding:14px 16px">Loading…</div>'; return; }
+
+    var codes = DATA.types.map(function(t){ return t.code; }).filter(function(c){ return typeMatch(c); });
+    var list = filtered(prefix);
+    var used = {}; list.forEach(function(l){ used[l.code] = 1; });
+    var cols = codes.filter(function(c){ return used[c]; });
+    if (!cols.length) cols = codes.slice(0, 1);
+
+    var emps = empList();
+    var rows = {}; emps.forEach(function(e){ if (empMatch(e.key)) rows[e.key] = {}; });
+    list.forEach(function(l){ if (rows[l.key]) rows[l.key][l.code] = (rows[l.key][l.code] || 0) + val(l.code); });
+
+    // tentative leaves (from the notes) of this month / year
+    var tenDays = {}, tenFoot = 0;
+    tentativeFor(prefix).forEach(function(t){ tenDays[t.key] = (tenDays[t.key] || 0) + t.days; });
+
+    var foot = {}; var grand = 0;
+    var h = '<table><thead><tr><th>Employee</th>' + cols.map(function(c){ return '<th style="color:'+color(c)+'">'+esc(c)+'</th>'; }).join('') + '<th class="tenhd" title="Tentative leaves (from the notes)">TEN</th><th>Total</th></tr></thead><tbody>';
+    emps.forEach(function(e){
+      if (!rows[e.key]) return;
+      var t = 0;
+      h += '<tr data-k="'+esc(e.key)+'"'+(state.emp!=='ALL' && empMatch(e.key)?' class="sel"':'')+'><td>'+esc(shortName(e.name))+'</td>';
+      cols.forEach(function(c){ var v = rows[e.key][c] || 0; t += v; foot[c] = (foot[c]||0) + v; h += '<td class="'+(v?'':'zero')+'">'+(v?fmtN(v):'–')+'</td>'; });
+      var tv = tenDays[e.key] || 0; t += tv; tenFoot += tv;
+      h += '<td class="tenv'+(tv?'':' zero')+'">'+(tv?fmtN(tv):'–')+'</td>';
+      grand += t;
+      h += '<td class="tot'+(t?'':' zero')+'">'+(t?fmtN(t):'–')+'</td></tr>';
+    });
+    h += '</tbody><tfoot><tr><td>Total</td>' + cols.map(function(c){ return '<td>'+fmtN(foot[c]||0)+'</td>'; }).join('') + '<td class="tenv">'+fmtN(tenFoot)+'</td><td class="tot">'+fmtN(grand)+'</td></tr></tfoot></table>';
+    var pending = yearPending(state.y);
+    if (isYear && pending) h += '<div class="empty" style="padding:8px 16px">Still loading ' + pending + ' month' + (pending===1?'':'s') + ' — totals will update.</div>';
+    $('sumWrap').innerHTML = h;
+
+    Array.prototype.forEach.call(document.querySelectorAll('#sumWrap tbody tr'), function(tr){
+      tr.addEventListener('click', function(){
+        var k = tr.getAttribute('data-k');
+        state.emp = (state.emp !== 'ALL' && empMatch(k)) ? 'ALL' : normName(empByKey[k].name); render();
+      });
+    });
+  }
+
+  function renderList(){
+    var key = ym(state.y, state.m);
+    if (monthBusy()) { $('listSub').textContent = MONTHS[state.m] + ' ' + state.y; $('leaveList').innerHTML = '<div class="empty" style="padding:10px 0">Loading…</div>'; return; }
+    var list = filtered(key), tens = tentativeFor(key);
+    var n = list.length + tens.length;
+    $('listSub').textContent = MONTHS[state.m] + ' ' + state.y + ' · ' + n + ' entr' + (n===1?'y':'ies');
+    if (!n) { $('leaveList').innerHTML = '<div class="empty" style="padding:10px 0">No leave matches the selected filters.</div>'; return; }
+    $('leaveList').innerHTML = list.map(function(l){
+      return '<div class="li"><span class="dt">'+esc(niceDate(l.d))+'</span><span>'+esc(titleCase(empByKey[l.key].name))+(l.pend?' <span class="tag pend">Unsaved</span>':'')+'</span><span class="badge" style="background:'+color(l.code)+'">'+esc(l.code)+'</span></div>';
+    }).join('')
+    // tentative leaves (from the notes): "Tentative" instead of a date
+    + tens.map(function(t){
+      return '<div class="li ten-li" title="' + esc(t.text) + '"><span class="dt ten-dt">Tentative</span><span>'+esc(titleCase(empByKey[t.key].name))+(t.pend?' <span class="tag pend">Unsaved</span>':'')+'</span><span class="badge ten-b" style="background:'+color(t.code)+'">'+esc(tenLabel(t))+'</span></div>';
+    }).join('');
+  }
+
+  function renderNotes(){
+    var key = ym(state.y, state.m);
+    var canAdd = DATA.canEdit && hasSheet(key) && !isLockedYm(key) && loaded[key];
+    $('mnAdd').style.display = canAdd ? '' : 'none';
+    var savedLeft = DATA.notes.filter(function(n){ return n.ym === key && !pendingMN[mnId(key, n.text, 'remove')]; });
+    $('mnClearAll').style.display = canAdd && isAdmin() && savedLeft.length > 1 ? '' : 'none';
+    var mayClear = function(t){ return isAdmin() || noteAbout(t, myName()); };
+    $('notes').className = 'notes' + (canAdd ? ' click' : '');
+    if (monthBusy()) { $('notes').innerHTML = '<div class="empty">Loading…</div>'; return; }
+
+    // notes in the sheet + unsaved adds, with unsaved removes crossed out
+    var items = DATA.notes.filter(function(n){ return n.ym === key; }).map(function(n){
+      return { text: n.text, rm: !!pendingMN[mnId(key, n.text, 'remove')], add: false };
+    });
+    Object.keys(pendingMN).forEach(function(id){
+      var p = pendingMN[id];
+      if (p.ym === key && p.op === 'add') items.push({ text: p.text, add: true, rm: false });
+    });
+    if (state.emp !== 'ALL') {
+      var names = selectedNames();
+      items = items.filter(function(n){
+        var t = n.text.toUpperCase();
+        // match first name + last name (e.g. "Karina Queen" = KARINA MAE QUEEN)
+        return names.some(function(nm){
+          var p = nm.split(' ');
+          return t.indexOf(p[0]) !== -1 && t.indexOf(p[p.length-1]) !== -1;
+        });
+      });
+    }
+    $('notes').innerHTML = items.length
+      ? items.map(function(n){
+          return '<div class="note' + (n.rm ? ' rm' : '') + (n.add ? ' add' : '') + '">' + esc(n.text)
+            + (n.add ? '<span class="tag pend">Unsaved</span>' : '') + (n.rm ? '<span class="tag pend">Removing · unsaved</span>' : '')
+            + (canAdd && mayClear(n.text) ? '<button class="x' + (n.rm || n.add ? ' undo' : '') + '" data-t="' + esc(n.text) + '" data-k="' + (n.add ? 'add' : (n.rm ? 'rm' : 'sheet')) + '" title="'
+                + (n.add ? 'Remove this unsaved note' : (n.rm ? 'Keep this note' : 'Clear this note from the sheet (on Save Changes)')) + '">'
+                + (n.add ? 'Cancel' : (n.rm ? 'Undo' : 'Clear')) + '</button>' : '')
+            + '</div>';
+        }).join('')
+      : '<div class="empty">No notes for ' + MONTHS[state.m] + ' ' + state.y + '.' + (canAdd ? ' Click here to add one.' : '') + '</div>';
+
+    Array.prototype.forEach.call(document.querySelectorAll('#notes .x'), function(b){
+      b.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        var t = b.getAttribute('data-t'), k = b.getAttribute('data-k');
+        if (k === 'add') delete pendingMN[mnId(key, t, 'add')];          // drop an unsaved add
+        else if (k === 'rm') delete pendingMN[mnId(key, t, 'remove')];   // undo a remove
+        else pendingMN[mnId(key, t, 'remove')] = { ym: key, text: t, op: 'remove' };
+        render();
+      });
+    });
+  }
+
+  // "Add note" window for the Notes section (planned leave without a final date)
+  var NUM_WORDS = ['One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'];
+  function openMonthNote(){
+    if (!DATA.canEdit) return;   // view-only account: do nothing
+    var key = ym(state.y, state.m), mName = MONTHS[state.m];
+    if (!(DATA.canEdit && hasSheet(key) && !isLockedYm(key) && loaded[key])) return;
+    plotEmp = null;
+    var emps = isAdmin() ? activeRoster() : [myName()];             // employees: only themselves
+    var pickEmp = isAdmin() ? (state.emp !== 'ALL' ? state.emp : emps[0]) : myName();
+    $('mTitle').textContent = 'Add a Note · ' + mName + ' ' + state.y;
+    $('mBody').innerHTML = '<div class="ned" style="margin-top:0;padding-top:0;border-top:none">'
+      + '<label>Planned leave (no final date yet)</label>'
+      + '<div class="grid3">'
+      + '<select id="mnTitle"><option>Ms.</option><option>Mr.</option><option>Mrs.</option></select>'
+      + '<select id="mnEmp"' + (isAdmin() ? '' : ' disabled') + '>' + emps.map(function(n){ return '<option value="'+esc(n)+'"'+(n===pickEmp?' selected':'')+'>'+esc(titleCase(n))+'</option>'; }).join('') + '</select>'
+      + '<select id="mnNum">' + NUM_WORDS.map(function(w,i){ return '<option value="'+(i+1)+'">'+(i+1)+'</option>'; }).join('') + '</select>'
+      + '<select id="mnType">' + DATA.types.map(function(t){ return '<option value="'+esc(t.code)+'">'+esc(t.code)+' – '+esc(t.name)+'</option>'; }).join('') + '</select>'
+      + '</div>'
+      + '<label for="mnText">Note (you can edit it)</label>'
+      + '<textarea id="mnText" maxlength="300"></textarea>'
+      + '<div class="row" style="margin-top:12px"><button class="primary" id="mnOk">Add note</button><button id="mnCancel">Cancel</button></div>'
+      + '<div class="hint">Shows on the page only. Click <b>Save Changes</b> (top of the page) to write it under "Note:" in the ' + esc(mName.slice(0,3) + ' ' + state.y) + ' sheet.</div>'
+      + '<div class="nmsg" id="noteMsg"></div></div>';
+    $('modalBg').classList.add('show');
+
+    var edited = false;
+    // pronoun from the Employee sheet (Ms. / Mr.) is selected automatically
+    function setPronoun(){
+      var r = (DATA.roster || []).filter(function(x){ return normName(x.name) === $('mnEmp').value; })[0];
+      var p = r && r.pronoun ? r.pronoun.replace(/\.?$/, '.') : '';
+      if (p && ['Ms.','Mr.','Mrs.'].indexOf(p) !== -1) $('mnTitle').value = p;
+    }
+    setPronoun();
+    $('mnEmp').addEventListener('change', setPronoun);
+    function build(){
+      if (edited) return;
+      var n = +$('mnNum').value;
+      $('mnText').value = 'For ' + $('mnTitle').value + ' ' + titleCase($('mnEmp').value) + ' – ' + NUM_WORDS[n-1] + ' (' + n + ') planned '
+        + $('mnType').value + ' in ' + mName + ' but no final date confirmed yet.';
+    }
+    ['mnTitle','mnEmp','mnNum','mnType'].forEach(function(id){ $(id).addEventListener('change', function(){ edited = false; build(); }); });
+    $('mnText').addEventListener('input', function(){ edited = true; });
+    build();
+    $('mnCancel').addEventListener('click', function(){ $('modalBg').classList.remove('show'); });
+    $('mnOk').addEventListener('click', function(){
+      var t = $('mnText').value.replace(/\s+/g, ' ').trim();
+      if (!t) { setNoteMsg('Type a note first.', true); return; }
+      var exists = DATA.notes.some(function(n){ return n.ym === key && n.text === t; }) || pendingMN[mnId(key, t, 'add')];
+      if (exists) { setNoteMsg('This note is already there.', true); return; }
+      pendingMN[mnId(key, t, 'add')] = { ym: key, text: t, op: 'add' };
+      $('modalBg').classList.remove('show');
+      render();
+      showToast('<b>Note added on the page.</b><br>Click Save Changes to save it to the sheet.', false);
+    });
+  }
+
+  var QUICK_NOTES = ['Holiday', 'Special Non-Working Holiday', 'Company Event', 'Team Building'];
+
+  // the day pop-up has 3 views: 'home' (info + 2 buttons), 'leave' (Plot a Leave), 'note' (Add a Note)
+  // Day-off = Saturday / Sunday (always)
+  function isDayOff(ds){
+    var dow = new Date(+ds.slice(0,4), +ds.slice(5,7)-1, +ds.slice(8,10)).getDay();
+    return dow === 0 || dow === 6;
+  }
+
+  function openDay(ds, view, msg, isErr){
+    if (!DATA.canEdit) return;   // view-only account (e.g. Payroll): do nothing
+    view = view || 'home';
+    var locked = isLockedYm(ds.slice(0,7));
+    var editable = DATA.canEdit && hasSheet(ds.slice(0,7)) && !locked;
+    if (!editable) view = 'home';
+    var off = isDayOff(ds);
+    if (off) return;   // Day-off (Sat / Sun): do nothing - no window
+    if (view === 'leave' && effHol(ds)) view = 'home';
+    $('mTitle').textContent = niceDate(ds) + ', ' + ds.slice(0,4);
+    var h = '';
+
+    if (view === 'home') {
+      var list = allLeaves().filter(function(l){ return l.d === ds && empMatch(l.key) && typeMatch(l.code); });
+      var tags = dayTags(ds);
+      h += tags ? '<div style="margin-bottom:10px">'+tags+'</div>' : '';
+      h += list.length
+        ? list.map(function(l){
+            var t = DATA.types.filter(function(x){ return x.code === l.code; })[0];
+            return '<div class="li"><span>'+esc(titleCase(empByKey[l.key].name))+(l.pend?' <span class="tag pend">Unsaved</span>':'')+'</span><span class="badge" style="background:'+color(l.code)+'" title="'+esc(t?t.name:l.code)+'">'+esc(l.code)+'</span></div>';
+          }).join('')
+        : '<div class="empty">No one is on leave' + (state.emp!=='ALL' ? ' for the selected employee' : '') + '.</div>';
+      if (locked && DATA.canEdit) h += '<div class="lockmsg">&#128274; This month is locked. Click <b>Unlock to Edit</b> (top of the page) to make changes.</div>';
+      if (editable) {
+        var hasClear = clearItems(ds).leaves.length || clearItems(ds).note;
+        if (plotEmp) h += '<div class="hint" style="margin-top:12px">Employee: <b>' + esc(titleCase(plotEmp)) + '</b></div>';
+        var isHol = effHol(ds);   // holiday (HOL): no Plot a Leave
+        h += '<div class="choices">' + (isHol ? '' : '<button class="primary" id="goLeave">Plot a Leave' + (isAdmin() ? '' : ' (mine)') + '</button>')
+           + (isAdmin() ? '<button id="goNote">Add a Note</button>' : '')
+           + (isAdmin() ? '<button id="goClear"'+(hasClear ? '' : ' disabled title="Nothing to clear on this date"')+'>Clear Leave/Note</button>'
+                        : (hasClear ? '<button id="goClear">Clear Leave</button>' : ''))   // not admin: only when a leave of theirs is plotted
+           + '</div>';
+        h += '<div class="nmsg" id="noteMsg"></div>';
+      }
+    }
+
+    else if (view === 'leave') {
+      var name = plotName(), key = keyForName(name);
+      var cur = allLeaves().filter(function(l){ return l.d === ds && l.key === key; })[0];
+      h += '<button class="back" id="goBack">&#8249; Back</button>';
+      h += '<div class="ned" style="margin-top:0;padding-top:0;border-top:none"><label>Plot a Leave for</label>'
+         + '<div class="who" style="margin-bottom:12px">'+esc(titleCase(name))+(cur ? ' <span style="font-weight:400;color:var(--muted)">(now: '+esc(cur.code)+(cur.pend?', unsaved':'')+')</span>' : '')+'</div>'
+         + '<label for="leaveSel">Leave Type</label><select id="leaveSel">'
+         + DATA.types.map(function(t){ return '<option value="'+esc(t.code)+'"'+(cur && cur.code===t.code?' selected':'')+'>'+esc(t.code)+' – '+esc(t.name)+'</option>'; }).join('')
+         + '</select>'
+         + '<div class="row"><button class="primary" id="leaveApply">'+(cur ? 'Change leave' : 'Plot leave')+'</button></div>'
+         + (pendingLeaves[ds+'|'+key] ? '<div style="margin-top:8px"><button id="leaveUndo" style="width:100%">Undo unsaved leave change</button></div>' : '')
+         + '<div class="hint">Shows on the page only. Click <b>Save Changes</b> (top of the page) to save all changes to the sheet.</div>'
+         + '<div class="nmsg" id="noteMsg"></div></div>';
+    }
+
+    else if (view === 'note') {
+      var curN = effNote(ds);
+      h += '<button class="back" id="goBack">&#8249; Back</button>';
+      h += '<div class="ned" style="margin-top:0;padding-top:0;border-top:none"><label for="noteInput">Add a Note</label>'
+         + '<input id="noteInput" maxlength="'+DATA.noteMax+'" placeholder="e.g. Holiday, TFMRC Christmas Party" value="'+esc(curN)+'">'
+         + '<div class="quick">' + QUICK_NOTES.map(function(q){ return '<button type="button" data-q="'+esc(q)+'">'+esc(q)+'</button>'; }).join('') + '</div>'
+         + '<div id="hnWrap" style="display:none;margin-bottom:12px"><label for="hnInput">Holiday name</label>'
+         + '<input id="hnInput" maxlength="60" placeholder="e.g. Rizal Day, Christmas Day" value="'+esc(effHolName(ds))+'">'
+         + '<div class="hint" style="margin-top:4px">For the labels only &mdash; not written to the sheet (the sheet gets HOL).</div></div>'
+         + '<div class="row"><button class="primary" id="noteApply">'+(curN ? 'Update note' : 'Add note')+'</button></div>'
+         + (isPending(ds) ? '<div style="margin-top:8px"><button id="noteUndo" style="width:100%">Undo unsaved note change</button></div>' : '')
+         + '<div class="hint">Shows on the page only. Click <b>Save Changes</b> (top of the page) to save all changes to the sheet.<br>'
+         + '<b>Holiday</b> (note with the word "Holiday"): puts <b>HOL</b> for each employee (leaves are kept). '
+         + '<b>Other notes</b>: written in the cell above the date. To remove a note, use <b>Clear Leave/Note</b>.</div>'
+         + '<div class="nmsg" id="noteMsg"></div></div>';
+    }
+
+    else if (view === 'clear') {
+      var ci = clearItems(ds);
+      h += '<button class="back" id="goBack">&#8249; Back</button>';
+      h += '<div class="ned" style="margin-top:0;padding-top:0;border-top:none"><label>Clear Leave / Note</label>';
+      ci.leaves.forEach(function(l){
+        h += '<div class="li"><span>'+esc(titleCase(empByKey[l.key].name))+(l.pend?' <span class="tag pend">Unsaved</span>':'')+'</span>'
+           + '<span class="badge" style="background:'+color(l.code)+';margin-left:auto">'+esc(l.code)+'</span>'
+           + '<button class="clr" data-k="'+esc(l.key)+'" style="margin-left:8px;padding:4px 10px;font-size:12px">Clear leave</button></div>';
+      });
+      if (ci.note) {
+        h += '<div class="li"><span>'+(ci.noteText ? 'Note: <b>'+esc(ci.noteText)+'</b>' : 'Holiday (HOL)')+'</span>'
+           + '<button id="clrNote" style="margin-left:auto;padding:4px 10px;font-size:12px">'+(ci.hol ? 'Clear holiday / note' : 'Clear note')+'</button></div>';
+      }
+      if (!ci.leaves.length && !ci.note) h += '<div class="empty">Nothing to clear on this date.</div>';
+      h += '<div class="hint">Shows on the page only. Click <b>Save Changes</b> (top of the page) to save all changes to the sheet.<br>'
+         + '<b>Clear leave</b>: puts back REG. <b>Clear holiday / note</b>: removes the note and puts back REG / DAY OFF where HOL was.</div>'
+         + '<div class="nmsg" id="noteMsg"></div></div>';
+    }
+
+    $('mBody').innerHTML = h;
+    $('modalBg').classList.add('show');
+    if (msg) setNoteMsg(msg, isErr);
+
+    if ($('goClear')) $('goClear').addEventListener('click', function(){ openDay(ds, 'clear'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.clr'), function(b){
+      b.addEventListener('click', function(){
+        var k = b.getAttribute('data-k');
+        stageLeave(ds, k, normName(empByKey[k].name), '');
+      });
+    });
+    if ($('clrNote')) $('clrNote').addEventListener('click', function(){ stageChange(ds, ''); });
+
+    // ---- buttons ----
+    if ($('goBack')) $('goBack').addEventListener('click', function(){ openDay(ds, 'home'); });
+    if ($('goLeave')) $('goLeave').addEventListener('click', function(){
+      var err = plotCheck(ds);
+      if (err) { setNoteMsg(err, true); return; }
+      openDay(ds, 'leave');
+    });
+    if ($('goNote')) $('goNote').addEventListener('click', function(){ openDay(ds, 'note'); });
+
+    if ($('leaveApply')) {
+      var k = keyForName(plotName()), pn = plotName();
+      $('leaveApply').addEventListener('click', function(){ stageLeave(ds, k, pn, $('leaveSel').value); });
+      if ($('leaveUndo')) $('leaveUndo').addEventListener('click', function(){
+        delete pendingLeaves[ds+'|'+k]; render(); openDay(ds, 'home', 'Unsaved leave change removed.');
+      });
+    }
+
+    if ($('noteInput')) {
+      // the Holiday name box shows when the note is a holiday
+      var syncHN = function(){ $('hnWrap').style.display = isHolNote($('noteInput').value) ? '' : 'none'; };
+      if (!$('noteInput').value && effHol(ds)) $('noteInput').value = 'Holiday';
+      syncHN();
+      $('noteInput').addEventListener('input', syncHN);
+      Array.prototype.forEach.call(document.querySelectorAll('.quick button'), function(b){
+        b.addEventListener('click', function(){
+          $('noteInput').value = b.getAttribute('data-q'); syncHN();
+          if (isHolNote($('noteInput').value)) $('hnInput').focus(); else $('noteInput').focus();
+        });
+      });
+      $('hnInput').addEventListener('keydown', function(e){ if (e.key === 'Enter') $('noteApply').click(); });
+      $('noteApply').addEventListener('click', function(){
+        var t = $('noteInput').value.replace(/\s+/g, ' ').trim();
+        if (!t) { setNoteMsg('Type a note first. To remove a note, use "Clear Leave/Note".', true); return; }
+        if (isHolNote(t)) pendingHN[ds] = $('hnInput').value.replace(/\s+/g, ' ').trim();
+        else delete pendingHN[ds];
+        stageChange(ds, t);
+      });
+      if ($('noteUndo')) $('noteUndo').addEventListener('click', function(){
+        delete pending[ds]; delete pendingHN[ds]; render(); openDay(ds, 'home', 'Unsaved note change removed.');
+      });
+      $('noteInput').addEventListener('keydown', function(e){ if (e.key === 'Enter') $('noteApply').click(); });
+    }
+  }
+
+  // what can be cleared on a date: leaves (of the selected employee, or everyone) and the note / holiday
+  function clearItems(ds){
+    var leaves = allLeaves().filter(function(l){ return l.d === ds && empMatch(l.key) && (isAdmin() || isMine(l.key)); });
+    var noteText = effNote(ds), hol = effHol(ds);
+    return { leaves: leaves, note: isAdmin() && (!!noteText || hol), noteText: noteText, hol: hol };   // day notes: Admin only
+  }
+
+  // validation before "Plot a Leave": returns an error message, or '' if OK
+  function plotCheck(ds){
+    if (!isAdmin() && plotEmp && plotEmp !== myName()) return 'You can only plot your own leave.';
+    var who = plotName();
+    if (who === 'ALL') return 'Please select an employee in the Employee dropdown first.';
+    var k = ds.slice(0,7), name = titleCase(who);
+    if (!(monthEmps[k] || []).some(function(n){ return n === who; }) || !keyForName(who)) {
+      return name + ' is not in the ' + MONTHS[+k.slice(5)-1] + ' ' + k.slice(0,4) + ' schedule sheet yet.';
+    }
+    var dow = new Date(+ds.slice(0,4), +ds.slice(5,7)-1, +ds.slice(8,10)).getDay();
+    if (dow === 0 || dow === 6) return 'This date is a DAY OFF (weekend). No leave needed.';
+    if (effHol(ds)) return 'This date is a holiday. No leave needed.';
+    return '';
+  }
+
+  function setNoteMsg(t, isErr){ var m = $('noteMsg'); if (!m) return; m.textContent = t; m.className = 'nmsg ' + (isErr ? 'err' : 'ok'); }
+
+  // put a leave on the page only (not the sheet yet); code '' = remove leave
+  function stageLeave(ds, key, name, code){
+    var id = ds + '|' + key, saved = savedLeave(ds, key);
+    if ((saved ? saved.code : '') === code) delete pendingLeaves[id];   // same as the sheet: no change
+    else pendingLeaves[id] = { d: ds, key: key, name: name, code: code };
+    afterStageClose(code ? '<b>' + esc(code) + ' plotted</b> for ' + esc(titleCase(name)) + ' on ' + esc(niceDate(ds)) + '.'
+                         : '<b>Leave cleared</b> for ' + esc(titleCase(name)) + ' on ' + esc(niceDate(ds)) + '.');
+  }
+
+  // after plotting / adding a note / clearing: close the window and always show Employee view
+  function afterStageClose(msg){
+    $('modalBg').classList.remove('show');
+    plotEmp = null;
+    state.view = 'emp';
+    render();
+    showToast(msg + '<br>Shown on the page only &mdash; click <b>Save Changes</b> to save to the sheet.', false);
+  }
+
+  // put a note change on the page only (not the sheet yet)
+  function stageChange(ds, text){
+    var savedNote = evMap[ds] || '';
+    var nameChanged = isHolNote(text) && (pendingHN[ds] || '') !== (holNameMap[ds] || '');
+    if (text === '') pendingHN[ds] = '';                                            // clearing also clears the holiday name
+    if (text === '' && !savedNote && !holSet[ds] && !holNameMap[ds]) { delete pending[ds]; delete pendingHN[ds]; }   // nothing to clear
+    else if (text !== '' && text === savedNote && !nameChanged) { delete pending[ds]; delete pendingHN[ds]; }      // no change
+    else if (text !== '' && isHolNote(text) && holSet[ds] && !savedNote && !nameChanged) { delete pending[ds]; delete pendingHN[ds]; } // already a holiday, same name
+    else pending[ds] = text;
+    afterStageClose(text ? '<b>' + (isHolNote(text) ? 'Holiday' : 'Note') + ' added</b> on ' + esc(niceDate(ds)) + ': ' + esc(isHolNote(text) && pendingHN[ds] ? pendingHN[ds] : text)
+                         : '<b>Note / holiday cleared</b> on ' + esc(niceDate(ds)) + '.');
+  }
+
+  function updateSaveBar(){
+    if (!DATA) { $('saveBox').style.display = 'none'; return; }
+    document.body.classList.toggle('viewonly', !DATA.canEdit);
+    if (!DATA.canEdit) {                                   // view-only account: Export only
+      $('saveBox').style.display = '';
+      $('saveLbl').textContent = 'View only'; $('saveLbl').className = '';
+      ['btnSave','btnDiscard','btnLock','btnAdmins'].forEach(function(id){ $(id).style.display = 'none'; });
+      return;
+    }
+    $('saveBox').style.display = '';
+    var n = pendCount();
+    $('btnSave').disabled = n === 0;
+    $('btnSave').innerHTML = '&#10003; Save Changes' + (n ? ' (' + n + ')' : '');
+    $('btnSave').style.display = '';
+    $('btnDiscard').style.display = n ? '' : 'none';
+    $('saveLbl').textContent = n ? n + ' unsaved change' + (n === 1 ? '' : 's') : 'No unsaved changes';
+    $('saveLbl').className = n ? 'has' : '';
+
+    var k = ym(state.y, state.m), lk = isLockedYm(k);
+    $('btnLock').style.display = isAdmin() ? '' : 'none';          // Lock In / Unlock: Admin only
+    $('btnAdmins').style.display = isAdmin() ? '' : 'none';        // Assign an Admin: Admin only
+    $('btnLock').disabled = !hasSheet(k) || !loaded[k];
+    $('btnLock').innerHTML = lk ? '&#128275; Unlock to Edit' : '&#128274; Lock In';
+    $('btnLock').className = 'lock-btn' + (lk ? ' unlock' : '');
+    $('btnLock').title = (lk ? 'Unlock ' : 'Lock ') + MONTHS[state.m] + ' ' + state.y;
+  }
+
+  /* ================= CONFIRM POP-UP ================= */
+  // nice-looking replacement for the browser's confirm() box
+  // opts: {title, icon, dark, text, points:[...], okLabel, okClass, cancelLabel, onOk}
+  function confirmPop(opts){
+    $('mTitle').textContent = opts.header || 'Please confirm';
+    $('mBody').innerHTML = '<div class="cf">'
+      + '<div class="cf-ic' + (opts.dark ? ' dark' : '') + '">' + (opts.icon || '?') + '</div>'
+      + '<h4>' + esc(opts.title) + '</h4>'
+      + '<p>' + opts.text + '</p>'
+      + (opts.points ? '<ul>' + opts.points.map(function(t){ return '<li>' + t + '</li>'; }).join('') + '</ul>' : '')
+      + '<div class="row"><button id="cfCancel">' + esc(opts.cancelLabel || 'Cancel') + '</button>'
+      + '<button id="cfOk" class="' + (opts.okClass || 'primary') + '">' + opts.okLabel + '</button></div></div>';
+    var m = document.querySelector('.modal'); m.classList.remove('pop'); void m.offsetWidth; m.classList.add('pop');
+    $('modalBg').classList.add('show');
+    $('cfOk').focus();
+    $('cfCancel').addEventListener('click', function(){ $('modalBg').classList.remove('show'); });
+    $('cfOk').addEventListener('click', function(){ $('modalBg').classList.remove('show'); opts.onOk(); });
+  }
+
+  /* ================= ASSIGN AN ADMIN (Admin only) ================= */
+  function adminsClick(){
+    $('mTitle').textContent = 'Assign an Admin';
+    $('mBody').innerHTML = '<div class="cf" style="text-align:left">'
+      + '<p style="margin-bottom:8px;text-align:left">Admins can plot and clear leaves for everyone, add notes and holidays, Lock In, and assign Admins. Changes save to the Employee sheet right away.</p>'
+      + '<div class="nmsg" id="noteMsg"></div>'
+      + '<div class="adm-list" id="admList"><div class="empty" style="padding:14px">Loading employees…</div></div>'
+      + '<div class="row"><button id="cfCancel">Close</button></div></div>';
+    $('modalBg').classList.add('show');
+    $('cfCancel').addEventListener('click', function(){ $('modalBg').classList.remove('show'); });
+    api().withSuccessHandler(drawAdmins)
+      .withFailureHandler(function(e){ $('admList').innerHTML = ''; setNoteMsg(e && e.message || String(e), true); })
+      .getAdmins();
+  }
+
+  function drawAdmins(list){
+    if (!$('admList')) return;
+    var count = list.filter(function(x){ return x.admin; }).length;
+    list.sort(function(a,b){ return (b.admin - a.admin) || a.name.localeCompare(b.name); });
+    $('admList').innerHTML = list.map(function(x){
+      var e = { name: x.name, names: [x.name], no: '' };
+      var btn = x.admin
+        ? (x.me ? '<button disabled title="You can\'t remove your own Admin access">You</button>'
+                : '<button class="take" data-n="' + esc(x.name) + '" data-a="0"' + (count <= 1 ? ' disabled title="There must be at least one Admin"' : '') + '>Remove</button>')
+        : '<button class="give" data-n="' + esc(x.name) + '" data-a="1">Make Admin</button>';
+      return '<div class="adm-row">' + avatarHtml(e)
+        + '<div class="nm2"><b>' + esc(titleCase(x.name)) + '</b>' + (x.admin ? '<span class="adm-tag">ADMIN</span>' : '')
+        + (x.nickname ? '<small>' + esc(x.nickname) + '</small>' : '') + '</div>' + btn + '</div>';
+    }).join('') || '<div class="empty" style="padding:14px">No Active employees found.</div>';
+    Array.prototype.forEach.call(document.querySelectorAll('.adm-row button[data-n]'), function(b){
+      b.addEventListener('click', function(){
+        var name = b.getAttribute('data-n'), give = b.getAttribute('data-a') === '1';
+        Array.prototype.forEach.call(document.querySelectorAll('.adm-row button'), function(x){ x.disabled = true; });
+        b.textContent = give ? 'Adding…' : 'Removing…';
+        api().withSuccessHandler(function(l){
+            drawAdmins(l);
+            setNoteMsg((give ? 'Admin access given to ' : 'Admin access removed from ') + titleCase(name) + '. Saved to the Employee sheet.', false);
+          })
+          .withFailureHandler(function(e){
+            setNoteMsg(e && e.message || String(e), true);
+            api().withSuccessHandler(drawAdmins).getAdmins();
+          })
+          .setAdmin(name, give);
+      });
+    });
+  }
+
+  /* ================= EXPORT TO EXCEL ================= */
+  function exportClick(){
+    var k = ym(state.y, state.m), sheetName = MONTHS[state.m].slice(0,3) + ' ' + state.y;
+    var has = hasSheet(k);
+    var unsaved = pendCount();
+    var TITLE = ' - Work Schedule - Treasury and Financial Management Reporting and Compliance Department.xlsx';
+    var fileName = function(y){ return y.slice(5,7) + '_' + y.slice(0,4) + TITLE; };
+    var short = function(y){ return MONTHS[+y.slice(5)-1].slice(0,3) + ' ' + y.slice(0,4); };
+
+    // Custom: month checkboxes, newest year first
+    var years = {};
+    DATA.months.forEach(function(m){ (years[m.slice(0,4)] = years[m.slice(0,4)] || []).push(m); });
+    var custom = Object.keys(years).sort().reverse().map(function(y){
+      return '<div class="exp-year"><div class="exp-yh"><b>' + y + '</b><button type="button" class="exp-all" data-y="' + y + '">All</button></div><div class="exp-months">'
+        + years[y].map(function(m){
+            return '<label><input type="checkbox" class="exp-m" value="' + m + '"' + (m === k ? ' checked' : '') + '>' + MONTHS[+m.slice(5)-1].slice(0,3) + '</label>';
+          }).join('') + '</div></div>';
+    }).join('');
+
+    $('mTitle').textContent = 'Export to Excel';
+    $('mBody').innerHTML = '<div class="cf">'
+      + '<div class="cf-ic">&#128196;</div><h4>Download as Excel (.xlsx)</h4>'
+      + '<p>Choose what to export.</p>'
+      + '<div class="exp-opts">'
+      + (has ? '<label class="exp-opt"><input type="radio" name="expw" value="ONE" checked><span><b>' + esc(sheetName) + ' sheet only</b><small>Only the ' + esc(sheetName) + ' sheet</small></span></label>' : '')
+      + '<label class="exp-opt"><input type="radio" name="expw" value="CUSTOM"' + (has ? '' : ' checked') + '><span><b>Custom</b><small>Tick the month sheets to include</small></span></label>'
+      + '<div class="exp-custom" id="expCustom" style="display:none">' + custom + '</div>'
+      + '<label class="exp-opt"><input type="radio" name="expw" value="ALL"><span><b>Whole file</b><small>All month sheets up to ' + esc(sheetName) + '</small></span></label>'
+      + '</div>'
+      + '<div class="exp-name">File name: <b id="expName"></b></div>'
+      + (unsaved ? '<p style="margin-top:10px;color:#a3261b;font-size:12.5px">You have ' + unsaved + ' unsaved change' + (unsaved===1?'':'s') + '. The export has only what is saved in the sheet.</p>' : '')
+      + '<div class="row"><button id="cfCancel">Cancel</button><button id="expGo" class="primary">&#11015; Download</button></div>'
+      + '<div class="nmsg" id="noteMsg"></div></div>';
+    $('modalBg').classList.add('show');
+
+    var choice = function(){ return document.querySelector('input[name="expw"]:checked').value; };
+    var ticked = function(){ return Array.prototype.map.call(document.querySelectorAll('.exp-m:checked'), function(c){ return c.value; }); };
+    // file name: one sheet = that month, custom = newest ticked month, whole file = the selected month
+    var update = function(){
+      var c = choice(), t = ticked();
+      $('expCustom').style.display = c === 'CUSTOM' ? '' : 'none';
+      var nameMonth = c === 'CUSTOM' ? (t.length ? t.slice().sort().pop() : null) : k;
+      $('expName').textContent = nameMonth ? fileName(nameMonth) : '(tick at least one month)';
+      $('expGo').disabled = c === 'CUSTOM' && !t.length;
+      if (c === 'CUSTOM') setNoteMsg(t.length ? t.length + ' sheet' + (t.length === 1 ? '' : 's') + ': ' + t.slice().sort().reverse().map(short).join(', ') : '', false);
+      else setNoteMsg('', false);
+    };
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="expw"], .exp-m'), function(el){ el.addEventListener('change', update); });
+    Array.prototype.forEach.call(document.querySelectorAll('.exp-all'), function(b){
+      b.addEventListener('click', function(){
+        var boxes = document.querySelectorAll('.exp-year .exp-m[value^="' + b.getAttribute('data-y') + '-"]');
+        var allOn = Array.prototype.every.call(boxes, function(c){ return c.checked; });
+        Array.prototype.forEach.call(boxes, function(c){ c.checked = !allOn; });
+        update();
+      });
+    });
+    update();
+
+    $('cfCancel').addEventListener('click', function(){ $('modalBg').classList.remove('show'); });
+    $('expGo').addEventListener('click', function(){
+      var c = choice();
+      var what = c === 'ONE' ? k : (c === 'CUSTOM' ? ticked() : 'ALL');
+      if (c === 'CUSTOM' && !what.length) { setNoteMsg('Tick at least one month.', true); return; }
+      $('expGo').disabled = true; $('expGo').innerHTML = 'Preparing…';
+      $('btnExport').disabled = true;
+      setNoteMsg('Making the Excel file… this can take a few seconds' + (c === 'CUSTOM' && what.length > 3 ? ' (longer for many sheets)' : '') + '.', false);
+      api()
+        .withSuccessHandler(function(f){
+          downloadBase64(f.data, f.name);
+          $('btnExport').disabled = false;
+          $('modalBg').classList.remove('show');
+          showToast('<b>&#11015; Downloaded ' + esc(f.name) + '</b><br>Check your Downloads folder.', false);
+        })
+        .withFailureHandler(function(e){
+          $('btnExport').disabled = false;
+          $('expGo').disabled = false; $('expGo').innerHTML = '&#11015; Download';
+          setNoteMsg(e && e.message || String(e), true);
+        })
+        .exportExcel(what, k);
+    });
+  }
+
+  // turns the file sent by the server into a download in the browser
+  function downloadBase64(b64, name){
+    var bin = atob(b64), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    var blob = new Blob([bytes], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+  }
+
+  /* ================= LOCK IN / UNLOCK ================= */
+  function pendingInMonth(k){
+    return Object.keys(pendingMN).some(function(id){ return pendingMN[id].ym === k; })
+        || Object.keys(pending).some(function(d){ return d.indexOf(k) === 0; })
+        || Object.keys(pendingLeaves).some(function(id){ return id.indexOf(k) === 0; });
+  }
+
+  function lockClick(){
+    var k = ym(state.y, state.m), label = MONTHS[state.m] + ' ' + state.y;
+    if (isLockedYm(k)) { openUnlock(k, label); return; }
+    if (pendingInMonth(k)) { showToast('<b style="color:#a3261b">' + esc(label) + ' has unsaved changes.</b><br>Click Save Changes (or Discard) first, then Lock In.', true); return; }
+    confirmPop({
+      header: 'Lock In', icon: '&#128274;', dark: true,
+      title: 'Lock In ' + label + '?',
+      text: 'This month will be finalized.',
+      points: ['The <b>"' + esc(MONTHS[+k.slice(5)-1].slice(0,3) + ' ' + k.slice(0,4)) + '"</b> sheet becomes read-only for <b>everyone</b> (you too) &mdash; any edit in Google Sheets is blocked or automatically undone.',
+               'No changes can be made in this portal until it is unlocked with the password.'],
+      okLabel: '&#128274; Lock In', okClass: 'lock-btn',
+      onOk: function(){ doLock(k, label); }
+    });
+  }
+
+  function doLock(k, label){
+    $('btnLock').disabled = true; $('btnLock').innerHTML = 'Locking…';
+    api()
+      .withSuccessHandler(function(m){ mergeMonth(m); writeMonths([m]); render(); showToast('<b>&#128274; ' + esc(label) + ' is locked in.</b><br>The sheet is now read-only for everyone.', false); })
+      .withFailureHandler(function(e){ render(); showToast('<b style="color:#a3261b">Could not lock.</b><br>' + esc(e && e.message || e), true); })
+      .lockMonth(k);
+  }
+
+  function openUnlock(k, label){
+    $('mTitle').textContent = 'Unlock ' + label;
+    $('mBody').innerHTML = '<div class="ned" style="margin-top:0;padding-top:0;border-top:none">'
+      + '<label for="pwInput">Password</label>'
+      + '<input id="pwInput" type="password" autocomplete="off" placeholder="Enter the Lock In password">'
+      + '<div class="row" style="margin-top:12px"><button class="primary" id="pwOk">Unlock to Edit</button><button id="pwCancel">Cancel</button></div>'
+      + '<div class="hint">Removes the protection from the "' + esc(label) + '" sheet so changes can be made again.</div>'
+      + '<div class="nmsg" id="noteMsg"></div></div>';
+    $('modalBg').classList.add('show');
+    $('pwInput').focus();
+    $('pwCancel').addEventListener('click', function(){ $('modalBg').classList.remove('show'); });
+    $('pwInput').addEventListener('keydown', function(e){ if (e.key === 'Enter') $('pwOk').click(); });
+    $('pwOk').addEventListener('click', function(){
+      var pw = $('pwInput').value;
+      if (!pw) { setNoteMsg('Enter the password.', true); return; }
+      $('pwOk').disabled = true; setNoteMsg('Checking…', false);
+      api()
+        .withSuccessHandler(function(m){
+          mergeMonth(m); writeMonths([m]); render();
+          $('modalBg').classList.remove('show');
+          showToast('<b>&#128275; ' + esc(label) + ' is unlocked.</b><br>You can make changes again.', false);
+        })
+        .withFailureHandler(function(e){
+          $('pwOk').disabled = false; $('pwInput').value = ''; $('pwInput').focus();
+          setNoteMsg(e && e.message || String(e), true);
+        })
+        .unlockMonth(k, pw);
+    });
+  }
+
+  // save ALL unsaved changes (leaves + notes) to the sheet
+  function saveAll(){
+    var leaves = Object.keys(pendingLeaves).sort().map(function(k){ var p = pendingLeaves[k]; return { d: p.d, name: p.name, code: p.code, _id: k }; });
+    var notes = Object.keys(pending).sort().map(function(d){ return { d: d, text: pending[d], holidayName: pendingHN[d] || '' }; });
+    var mnotes = Object.keys(pendingMN).map(function(id){ var p = pendingMN[id]; return { ym: p.ym, text: p.text, op: p.op }; });
+    var n = leaves.length + notes.length + mnotes.length;
+    if (!n) return;
+    $('btnSave').disabled = true; $('btnDiscard').disabled = true;
+    $('btnSave').innerHTML = 'Saving ' + n + '…';
+    var sentLeaves = {}; leaves.forEach(function(l){ sentLeaves[l.d + '|' + l.name] = l; });
+    api()
+      .withSuccessHandler(function(res){
+        res.months.forEach(mergeMonth);
+        writeMonths(res.months);
+        var errs = [], infos = [];
+        res.results.forEach(function(r){
+          if (r.kind === 'mnote') {
+            if (r.ok) delete pendingMN[mnId(r.ym, r.text, r.op)];
+            (r.ok ? infos : errs).push(MONTHS[+r.ym.slice(5)-1] + ' note: ' + (r.ok ? r.info : r.error));
+            return;
+          }
+          var line = niceDate(r.d) + ': ' + (r.ok ? r.info : r.error);
+          if (r.kind === 'leave') {
+            var sent = sentLeaves[r.d + '|' + r.name];
+            if (r.ok && sent && pendingLeaves[sent._id] && pendingLeaves[sent._id].code === r.code) delete pendingLeaves[sent._id];
+          } else if (r.ok && pending[r.d] === r.text) { delete pending[r.d]; delete pendingHN[r.d]; }
+          (r.ok ? infos : errs).push(line);
+        });
+        $('btnDiscard').disabled = false;
+        render();
+        showToast((infos.length ? '<b>Saved ' + infos.length + ' change' + (infos.length===1?'':'s') + ' to the sheet.</b><ul>' + infos.map(function(t){ return '<li>'+esc(t)+'</li>'; }).join('') + '</ul>' : '')
+          + (errs.length ? '<b style="color:#a3261b">Not saved (' + errs.length + '):</b><ul>' + errs.map(function(t){ return '<li>'+esc(t)+'</li>'; }).join('') + '</ul>' : ''), errs.length > 0);
+      })
+      .withFailureHandler(function(e){
+        $('btnDiscard').disabled = false;
+        updateSaveBar();
+        showToast('<b style="color:#a3261b">Nothing was saved.</b><br>' + esc(e && e.message || e), true);
+      })
+      .saveChanges({ leaves: leaves.map(function(l){ return { d: l.d, name: l.name, code: l.code }; }), notes: notes, monthNotes: mnotes });
+  }
+
+  var toastTimer = null;
+  function showToast(html, isErr){
+    $('toastBody').innerHTML = html;
+    $('toast').className = 'toast show' + (isErr ? ' err' : '');
+    clearTimeout(toastTimer);
+    if (!isErr) toastTimer = setTimeout(function(){ $('toast').className = 'toast'; }, 9000);
+  }
+
+  /* ================= EVENTS ================= */
+  function go(delta){
+    var d = new Date(state.y, state.m + delta, 1);
+    state.y = d.getFullYear(); state.m = d.getMonth();
+    render();
+  }
+  $('selMonth').addEventListener('change', function(){ state.m = +this.value; render(); });
+  $('selYear').addEventListener('change', function(){ state.y = +this.value; render(); });
+  $('selEmp').addEventListener('change', function(){ state.emp = this.value; render(); });
+  $('btnPrev').addEventListener('click', function(){ go(-1); });
+  $('btnNext').addEventListener('click', function(){ go(1); });
+  $('btnRefresh').addEventListener('click', function(){ loadInitial(true); });   // unsaved changes are kept
+  $('btnSave').addEventListener('click', saveAll);
+  $('btnLock').addEventListener('click', lockClick);
+  $('btnExport').addEventListener('click', exportClick);
+  $('btnAdmins').addEventListener('click', adminsClick);
+  $('mnAdd').addEventListener('click', function(ev){ ev.stopPropagation(); openMonthNote(); });
+  $('mnClearAll').addEventListener('click', function(ev){
+    ev.stopPropagation();
+    var key = ym(state.y, state.m);
+    var list = DATA.notes.filter(function(n){ return n.ym === key && !pendingMN[mnId(key, n.text, 'remove')]; });
+    if (!list.length) return;
+    confirmPop({
+      header: 'Clear notes', icon: '&#128465;',
+      title: 'Clear all ' + list.length + ' notes?',
+      text: 'All notes for ' + MONTHS[state.m] + ' ' + state.y + ' will be removed from the "Note:" section when you click <b>Save Changes</b>. You can still Undo each one before saving.',
+      okLabel: 'Clear all', okClass: 'save-btn',
+      onOk: function(){ list.forEach(function(n){ pendingMN[mnId(key, n.text, 'remove')] = { ym: key, text: n.text, op: 'remove' }; }); render(); }
+    });
+  });
+  $('notes').addEventListener('click', function(){ openMonthNote(); });
+  function setView(v){ state.view = v; plotEmp = null; render(); }
+  $('vCal').addEventListener('click', function(){ setView('cal'); });
+  $('btnDiag').addEventListener('click', function(){ state.showDiag = !state.showDiag; renderCalendar(); });
+  $('vEmp').addEventListener('click', function(){ setView('emp'); });
+  $('btnDiscard').addEventListener('click', function(){
+    var n = pendCount();
+    if (!n) return;
+    confirmPop({
+      header: 'Discard changes', icon: '&#8634;',
+      title: 'Discard ' + n + ' unsaved change' + (n===1?'':'s') + '?',
+      text: 'All leaves and notes you added or cleared on the page (not yet saved) will be removed. The sheet is not changed.',
+      okLabel: 'Discard', okClass: 'save-btn',
+      onOk: function(){ pending = {}; pendingLeaves = {}; pendingMN = {}; pendingHN = {}; render(); }
+    });
+  });
+  $('toastClose').addEventListener('click', function(){ $('toast').className = 'toast'; });
+  // warn before closing the page with unsaved changes
+  window.addEventListener('beforeunload', function(e){
+    if (pendCount()) { e.preventDefault(); e.returnValue = ''; }
+  });
+  $('mClose').addEventListener('click', function(){ $('modalBg').classList.remove('show'); });
+  $('modalBg').addEventListener('click', function(e){ if (e.target === this) this.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') $('modalBg').classList.remove('show'); });
+
+  // start: the log-in screen first (or straight in if already logged in on this tab)
+  $('loginLogo').src = document.querySelector('header .logo') ? document.querySelector('header .logo').src : '';
+  $('loginForm').addEventListener('submit', doLogin);
+  $('empShow').addEventListener('click', function(){ var i = $('empNo'); i.type = i.type === 'password' ? 'text' : 'password'; i.focus(); });
+  $('btnLogout').addEventListener('click', doLogout);
+  function startApp(){
+  // Auto log-in: opened from the TFMRC Portal with a one-time pass (?sso=...)
+  var pass = new URLSearchParams(location.search).get('sso');
+  if (pass && history.replaceState) history.replaceState(null, '', location.pathname);   // remove it from the address bar
+  if (pass) {
+    $('loading').querySelector('div:last-child').textContent = 'Signing you in…';
+    bridgeP('ssoLogin', [pass])
+      .then(function(r){
+        // same as a normal log-in
+        TOKEN = r.token; try { sessionStorage.setItem('tfmrcToken', TOKEN); } catch (e) {}
+        saveUser(r.user);
+        $('loginScreen').style.display = 'none';
+        state.y = null; pending = {}; pendingLeaves = {}; pendingMN = {}; pendingHN = {};
+        loadInitial(false);
+      })
+      .catch(function(e){
+        // e.g. an expired link: use the saved log-in of this tab, or show the normal log-in
+        if (TOKEN) loadInitial(false);
+        else showLogin(String(e && e.message || e));
+      });
+  }
+  else if (TOKEN) loadInitial(false); else showLogin('');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startApp);
+  else startApp();
+</script>
+<script type="module">
+/* Firebase SDK: loads Firestore, then tells the page it is ready (window.FB) */
+const V = '10.12.2';
+try {
+  const cfg = (window.TFMRC_CONFIG || {}).firebase || {};
+  if (!cfg.projectId || /PASTE/.test(cfg.projectId)) throw new Error('The Firebase settings in config.js are not filled in yet.');
+  const appM = await import('https://www.gstatic.com/firebasejs/' + V + '/firebase-app.js');
+  const fs = await import('https://www.gstatic.com/firebasejs/' + V + '/firebase-firestore.js');
+  const app = appM.initializeApp(cfg);
+  let db;
+  try { db = fs.initializeFirestore(app, { localCache: fs.persistentLocalCache({ tabManager: fs.persistentMultipleTabManager() }) }); }
+  catch (e) { db = fs.getFirestore(app); }
+  window.FB = { db, doc: fs.doc, collection: fs.collection, onSnapshot: fs.onSnapshot, writeBatch: fs.writeBatch };
+} catch (e) { window.FB_ERROR = (e && e.message) || String(e); }
+window.dispatchEvent(new Event('fb-ready'));
+</script>
+</body>
+</html>
